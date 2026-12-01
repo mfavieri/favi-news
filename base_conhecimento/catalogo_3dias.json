@@ -1,24 +1,24 @@
 {
-  "atualizado_em": "01/12/2026 03:16:29",
-  "atualizado_iso": "2026-12-01T03:16:29.006855",
-  "proximo_giro_em": "01/12/2026 03:31:29",
-  "proximo_giro_iso": "2026-12-01T03:31:29.006855",
+  "atualizado_em": "01/12/2026 03:31:30",
+  "atualizado_iso": "2026-12-01T03:31:30.771878",
+  "proximo_giro_em": "01/12/2026 03:46:30",
+  "proximo_giro_iso": "2026-12-01T03:46:30.771878",
   "janela_dias": 7,
-  "total_itens": 801,
+  "total_itens": 799,
   "status_ciclo": {
     "estado": "concluido",
-    "verificado_em": "01/12/2026 03:16:29",
-    "hora_curta": "03:16",
-    "proximo_giro": "03:31",
+    "verificado_em": "01/12/2026 03:31:30",
+    "hora_curta": "03:31",
+    "proximo_giro": "03:46",
     "novas_paginas": 0,
     "fontes_verificadas": 25,
-    "expurgados_ciclo": 0,
-    "total_ativas_3dias": 801,
-    "mensagem": "Giro 03:16 OK • sem novas páginas (25 fontes varridas) • Próximo às 03:31"
+    "expurgados_ciclo": 4,
+    "total_ativas_3dias": 799,
+    "mensagem": "Giro 03:31 OK • sem novas páginas (25 fontes varridas) • Próximo às 03:46"
   },
   "itens": [
     {
-      "carimbo_ts": "20261201-031608",
+      "carimbo_ts": "20261201-033112",
       "titulo": "Niterói - RJ Agora: 22°C (Chuviscos • Sem Chuva (0 mm)) • Vento 6 km/h | Máx 29°C / Mín 22°C",
       "fonte": "Climatempo & Defesa Civil • Niterói - RJ",
       "categoria_id": "Clima",
@@ -27,7 +27,7 @@
       "cor": "#0284c7",
       "subtopico": "Niteroi",
       "tipo_artefato": "R",
-      "data_fato_formatada": "01/12/2026 às 03h16",
+      "data_fato_formatada": "01/12/2026 às 03h31",
       "resenha_texto": "Estação Niterói registra agora 22°C (Chuviscos • Sem Chuva (0 mm)), sensação de 26°C, vento de 6 km/h e umidade de 96%. ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 6 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-01 23:59.",
       "pontos_chave": [
         "Agora na Estação Niterói: ☁️ 22°C (Chuviscos • Sem Chuva (0 mm)) — Vento 6 km/h, sensação 26°C e umidade 96%.",
@@ -36,8 +36,8 @@
         "📅 Previsão Amanhã (2026-12-02) em Niterói: ⛈️ Tempestade com Raios — Mínima 22°C / Máxima 33°C (Chance de chuva: 48%)."
       ],
       "alerta_defesa_civil": "",
-      "arquivo_r": "20261201-031608_R_Clima_Niteroi.html",
-      "arquivo_n": "20261201-031608_N_Clima_Niteroi.html",
+      "arquivo_r": "20261201-033112_R_Clima_Niteroi.html",
+      "arquivo_n": "20261201-033112_N_Clima_Niteroi.html",
       "arquivo_a": "",
       "url_original": "https://www.climatempo.com.br/previsao-do-tempo/cidade/315/niteroi-rj",
       "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgODAwIDQyMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMjg0YzciLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMwMzY5YTEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgZmlsbD0idXJsKCNza3kpIiByeD0iMTYiLz4KICA8Y2lyY2xlIGN4PSI2ODAiIGN5PSI5MCIgcj0iMTEwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMTIiLz4KICA8dGV4dCB4PSI3NTIiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjYmFlNmZkIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjE5IiBsZXR0ZXItc3BhY2luZz0iMS4yIj7wn5ONIEVTVEHDh8ODTyBPRklDSUFMIOKAoiBOSVRFUsOTSSAtIFJKPC90ZXh0PgogIDx0ZXh0IHg9IjQ4IiB5PSIxNjQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iMTAwIj4yMsKwQzwvdGV4dD4KICA8dGV4dCB4PSIzMzAiIHk9IjEyNCIgZm9udC1zaXplPSI2MiI+4piB77iPPC90ZXh0PgogIDx0ZXh0IHg9IjQxNSIgeT0iMTIwIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI1Ij5DaHV2aXNjb3Mg4oCiIFNlbSBDaHV2YSAoMCBtPC90ZXh0PgogIDx0ZXh0IHg9IjQxNSIgeT0iMTU4IiBmaWxsPSIjZmRlMDQ3IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjIyIj5TZW5zYcOnw6NvIHTDqXJtaWNhOiAyNsKwQzwvdGV4dD4KICA8cmVjdCB4PSI0OCIgeT0iMjM2IiB3aWR0aD0iNzA0IiBoZWlnaHQ9IjEwNCIgcng9IjE2IiBmaWxsPSIjMGYxNzJhIiBmaWxsLW9wYWNpdHk9IjAuNjgiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLW9wYWNpdHk9IjAuMzUiLz4KICA8dGV4dCB4PSI4NiIgeT0iMjc0IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE3Ij5Nw41OIC8gTcOBWCBIT0pFPC90ZXh0PgogIDx0ZXh0IHg9Ijg2IiB5PSIzMTQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPuKshyAyMsKwQyAgLyAg4qyGIDI5wrBDPC90ZXh0PgogIDx0ZXh0IHg9IjM2MCIgeT0iMjc0IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE3Ij5DSEFOQ0UgREUgQ0hVVkE8L3RleHQ+CiAgPHRleHQgeD0iMzYwIiB5PSIzMTQiIGZpbGw9IiMzOGJkZjgiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPuKYlCAxMDAlPC90ZXh0PgogIDx0ZXh0IHg9IjU5NSIgeT0iMjc0IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE3Ij5VTUlEQURFIEFSPC90ZXh0PgogIDx0ZXh0IHg9IjU5NSIgeT0iMzE0IiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI2Ij7wn5KnIDk2JTwvdGV4dD4KPC9zdmc+"
@@ -11502,50 +11502,6 @@
       "arquivo_r": "20261130-041400_R_Niteroi_Cidade.html",
       "arquivo_n": "20261130-041400_N_Niteroi_Cidade.html",
       "url_original": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTnBLOUpBcktnejNJVDc5bnQyMlkxZkVrZHA3ZWJPVFJTS3B4OVVtQVRBbDZxYVQ2NFNPVTh2NF9kSHAtd3I4LW93RjdvSWYyc0ZfdmdiZ293UWwwX1VqbW5YTEIyOG41TmRFQmtGcmZ5R1l0TDhVOWdPQmw0V2tlOTAxZkpheXdLQ3c?oc=5",
-      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzBlYTVlOSIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfj5nvuI88L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIE5JVEVSw5NJPC90ZXh0Pgo8L3N2Zz4="
-    },
-    {
-      "carimbo_ts": "20261130-032028",
-      "titulo": "Niterói tem alerta laranja e previsão de chuva forte - Folha do Leste",
-      "fonte": "Notícias de Niterói (Icaraí, Região Oceânica e Centro)",
-      "categoria_id": "Niteroi",
-      "categoria_rotulo": "Niterói",
-      "icone": "🏙️",
-      "cor": "#0ea5e9",
-      "subtopico": "Cidade",
-      "tipo_artefato": "RN",
-      "data_fato_formatada": "30/11/2026 às 03h20",
-      "resenha_texto": "Niterói tem alerta laranja e previsão de chuva forte Folha do Leste",
-      "pontos_chave": [
-        "Fato Central: Niterói tem alerta laranja e previsão de chuva forte - Folha do Leste",
-        "Contexto: Niterói tem alerta laranja e previsão de chuva forte Folha do Leste",
-        "Apuração publicada por Notícias de Niterói (Icaraí, Região Oceânica e Centro)."
-      ],
-      "arquivo_r": "20261130-032028_R_Niteroi_Cidade.html",
-      "arquivo_n": "20261130-032028_N_Niteroi_Cidade.html",
-      "url_original": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wNndHMXJZUVd6R1hTd00tWkFEQlJxWF84TnRwZzh5Nm1xQXFoaEpQRlR3ak5KNVdhalROMlpsZFpKaU1fTXI2eHlBd3BTbFhlV0F5MXNjSl8xU0RZUm1oZ1FEYW03NFEtVmtIbm5hd1FhV09LTVp3RkhSaXR3bDA?oc=5",
-      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzBlYTVlOSIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfj5nvuI88L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIE5JVEVSw5NJPC90ZXh0Pgo8L3N2Zz4="
-    },
-    {
-      "carimbo_ts": "20261130-031900",
-      "titulo": "Concursos Sudeste: os EDITAIS previstos nos próximos meses! - Estratégia Concursos",
-      "fonte": "Notícias de Niterói (Icaraí, Região Oceânica e Centro)",
-      "categoria_id": "Niteroi",
-      "categoria_rotulo": "Niterói",
-      "icone": "🏙️",
-      "cor": "#0ea5e9",
-      "subtopico": "Cidade",
-      "tipo_artefato": "RN",
-      "data_fato_formatada": "30/11/2026 às 03h19",
-      "resenha_texto": "Concursos Sudeste: os EDITAIS previstos nos próximos meses! Estratégia Concursos",
-      "pontos_chave": [
-        "Fato Central: Concursos Sudeste: os EDITAIS previstos nos próximos meses! - Estratégia Concursos",
-        "Contexto: Concursos Sudeste: os EDITAIS previstos nos próximos meses! Estratégia Concursos",
-        "Apuração publicada por Notícias de Niterói (Icaraí, Região Oceânica e Centro)."
-      ],
-      "arquivo_r": "20261130-031900_R_Niteroi_Cidade.html",
-      "arquivo_n": "20261130-031900_N_Niteroi_Cidade.html",
-      "url_original": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XQ1dXRGM2YkZZeHFvSmlKZENTR1E2Vm96ZzZhZ1ZGRDRDdng0TkpscHFyM08zc3RsOU5rMk1zZ2xKUXQweVo1cVVfWHZSVUFyZTBZbmZzWmtaRkprQVN2dUc0dktRZ1hxb3fSAW9BVV95cUxNSUZjQTdyNGdVSGlhUnVPNm9vUTMyQURfc19kNWpPV180VmtuT1RIb3Q5T3h3bUlLVGtoMmFVeUIwcXdIRDdhUGhWd1VTSHJuRThpempTa1ZOc2Z0RXdTWWJ1NXgyVW5YX0kyV2dwQTA?oc=5",
       "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzBlYTVlOSIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfj5nvuI88L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIE5JVEVSw5NJPC90ZXh0Pgo8L3N2Zz4="
     },
     {
