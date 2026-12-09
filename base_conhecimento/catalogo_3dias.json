@@ -1,24 +1,24 @@
 {
-  "atualizado_em": "09/12/2026 01:01:53",
-  "atualizado_iso": "2026-12-09T01:01:53.676402",
-  "proximo_giro_em": "09/12/2026 01:16:53",
-  "proximo_giro_iso": "2026-12-09T01:16:53.676402",
+  "atualizado_em": "09/12/2026 01:16:40",
+  "atualizado_iso": "2026-12-09T01:16:40.012319",
+  "proximo_giro_em": "09/12/2026 01:31:40",
+  "proximo_giro_iso": "2026-12-09T01:31:40.012319",
   "janela_dias": 7,
-  "total_itens": 872,
+  "total_itens": 870,
   "status_ciclo": {
     "estado": "concluido",
-    "verificado_em": "09/12/2026 01:01:53",
-    "hora_curta": "01:01",
-    "proximo_giro": "01:16",
-    "novas_paginas": 2,
+    "verificado_em": "09/12/2026 01:16:40",
+    "hora_curta": "01:16",
+    "proximo_giro": "01:31",
+    "novas_paginas": 0,
     "fontes_verificadas": 25,
-    "expurgados_ciclo": 4,
-    "total_ativas_3dias": 872,
-    "mensagem": "Giro 01:01 OK • +2 nova(s) página(s) coletada(s) • Próximo às 01:16"
+    "expurgados_ciclo": 2,
+    "total_ativas_3dias": 870,
+    "mensagem": "Giro 01:16 OK • sem novas páginas (25 fontes varridas) • Próximo às 01:31"
   },
   "itens": [
     {
-      "carimbo_ts": "20261209-010135",
+      "carimbo_ts": "20261209-011621",
       "titulo": "Niterói - RJ Agora: 22°C (Sol com Poucas Nuvens • Sem Chuva (0 mm)) • Vento 6 km/h | Máx 28°C / Mín 21°C",
       "fonte": "Climatempo & Defesa Civil • Niterói - RJ",
       "categoria_id": "Clima",
@@ -27,7 +27,7 @@
       "cor": "#0284c7",
       "subtopico": "Niteroi",
       "tipo_artefato": "R",
-      "data_fato_formatada": "09/12/2026 às 01h01",
+      "data_fato_formatada": "09/12/2026 às 01h16",
       "resenha_texto": "Estação Niterói registra agora 22°C (Sol com Poucas Nuvens • Sem Chuva (0 mm)), sensação de 25°C, vento de 6 km/h e umidade de 96%. ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 6 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-09 23:59.",
       "pontos_chave": [
         "Agora na Estação Niterói: 🌤️ 22°C (Sol com Poucas Nuvens • Sem Chuva (0 mm)) — Vento 6 km/h, sensação 25°C e umidade 96%.",
@@ -36,8 +36,8 @@
         "📅 Previsão Amanhã (2026-12-10) em Niterói: ⛅ Variável — Mínima 22°C / Máxima 33°C (Chance de chuva: 33%)."
       ],
       "alerta_defesa_civil": "",
-      "arquivo_r": "20261209-010135_R_Clima_Niteroi.html",
-      "arquivo_n": "20261209-010135_N_Clima_Niteroi.html",
+      "arquivo_r": "20261209-011621_R_Clima_Niteroi.html",
+      "arquivo_n": "20261209-011621_N_Clima_Niteroi.html",
       "arquivo_a": "",
       "url_original": "https://www.climatempo.com.br/previsao-do-tempo/cidade/315/niteroi-rj",
       "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgODAwIDQyMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMjg0YzciLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMwMzY5YTEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgZmlsbD0idXJsKCNza3kpIiByeD0iMTYiLz4KICA8Y2lyY2xlIGN4PSI2ODAiIGN5PSI5MCIgcj0iMTEwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMTIiLz4KICA8dGV4dCB4PSI3NTIiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjYmFlNmZkIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjE5IiBsZXR0ZXItc3BhY2luZz0iMS4yIj7wn5ONIEVTVEHDh8ODTyBPRklDSUFMIOKAoiBOSVRFUsOTSSAtIFJKPC90ZXh0PgogIDx0ZXh0IHg9IjQ4IiB5PSIxNjQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iMTAwIj4yMsKwQzwvdGV4dD4KICA8dGV4dCB4PSIzMzAiIHk9IjEyNCIgZm9udC1zaXplPSI2MiI+8J+MpO+4jzwvdGV4dD4KICA8dGV4dCB4PSI0MTUiIHk9IjEyMCIgZmlsbD0iI2ZmZmZmZiIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjgwMCIgZm9udC1zaXplPSIyNSI+U29sIGNvbSBQb3VjYXMgTnV2ZW5zIOKAoiBTZTwvdGV4dD4KICA8dGV4dCB4PSI0MTUiIHk9IjE1OCIgZmlsbD0iI2ZkZTA0NyIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIyMiI+U2Vuc2HDp8OjbyB0w6lybWljYTogMjXCsEM8L3RleHQ+CiAgPHJlY3QgeD0iNDgiIHk9IjIzNiIgd2lkdGg9IjcwNCIgaGVpZ2h0PSIxMDQiIHJ4PSIxNiIgZmlsbD0iIzBmMTcyYSIgZmlsbC1vcGFjaXR5PSIwLjY4IiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS1vcGFjaXR5PSIwLjM1Ii8+CiAgPHRleHQgeD0iODYiIHk9IjI3NCIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxNyI+TcONTiAvIE3DgVggSE9KRTwvdGV4dD4KICA8dGV4dCB4PSI4NiIgeT0iMzE0IiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI2Ij7irIcgMjHCsEMgIC8gIOKshiAyOMKwQzwvdGV4dD4KICA8dGV4dCB4PSIzNjAiIHk9IjI3NCIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxNyI+Q0hBTkNFIERFIENIVVZBPC90ZXh0PgogIDx0ZXh0IHg9IjM2MCIgeT0iMzE0IiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI2Ij7imJQgNjUlPC90ZXh0PgogIDx0ZXh0IHg9IjU5NSIgeT0iMjc0IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE3Ij5VTUlEQURFIEFSPC90ZXh0PgogIDx0ZXh0IHg9IjU5NSIgeT0iMzE0IiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI2Ij7wn5KnIDk2JTwvdGV4dD4KPC9zdmc+"
@@ -195,29 +195,6 @@
       "arquivo_n": "20261209-000842_N_Variedades_GastronomiaFestas.html",
       "url_original": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOakdLLVYwSUNaVVpmY1F1VzFGQUxycXBETHhEdDJJSGx3aHBTUVVEX1ViYkJyTEh2MW9QVFBFY1RnY2tfemJuLVRyakM0VTFJR0k3d0JHN1BUWG9kY0tfbWpXdTJHMnNmX1lBM01pVXA4ZUcyTG9fc1BqMDZhMlVZbmx2TW9POFRqbTIwNDdwSDdaVXJndU9sZmwxZVhkTjN5TXl4Um05ZmZPenUtNlN0amlkMFBOSGhsSGljSzk1SkVOaE9rVHc?oc=5",
       "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2Q5NDZlZiIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfjq08L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIFZBUklFREFERVM8L3RleHQ+Cjwvc3ZnPg=="
-    },
-    {
-      "carimbo_ts": "20261209-000210",
-      "titulo": "Temporais devem atingir os três estados do Sul nesta quarta; novo ciclone pode se formar à noite - G1",
-      "fonte": "Alertas de Clima (MSN Clima & INMET RJ/Niterói)",
-      "categoria_id": "Clima",
-      "categoria_rotulo": "Clima Niterói",
-      "icone": "🚨",
-      "cor": "#ef4444",
-      "subtopico": "AlertaRJ",
-      "tipo_artefato": "A",
-      "data_fato_formatada": "09/12/2026 às 00h02",
-      "resenha_texto": "Temporais devem atingir os três estados do Sul nesta quarta; novo ciclone pode se formar à noite G1",
-      "pontos_chave": [
-        "Fato Central: Temporais devem atingir os três estados do Sul nesta quarta; novo ciclone pode se formar à noite - G1",
-        "Contexto: Temporais devem atingir os três estados do Sul nesta quarta; novo ciclone pode se formar à noite G1",
-        "Apuração publicada por Alertas de Clima (MSN Clima & INMET RJ/Niterói)."
-      ],
-      "arquivo_a": "20261209-000210_A_Clima_AlertaRJ.html",
-      "arquivo_r": "20261209-000210_A_Clima_AlertaRJ.html",
-      "arquivo_n": "20261209-000210_A_Clima_AlertaRJ.html",
-      "url_original": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSE1NcUFBRjY4UTZyUnF2SmtuNWdLcWZrRkFSMUJRNW1Oay1Ub0NYVHVWMDFoelpxUE56bXdxblZfZzlrU3RNT2x0d0FXLTdQOFBkeWMyZUpVLVVZaldpeklmTE5BeFFjYXlKeEdnOGpZSjZFc1JWbUhobzdsQWJMR3czRU8xaHM0RXRwMWpHOHhMQnFxbmhxbtIBmAFBVV95cUxNSE1NcUFBRjY4UTZyUnF2SmtuNWdLcWZrRkFSMUJRNW1Oay1Ub0NYVHVWMDFoelpxUE56bXdxblZfZzlrU3RNT2x0d0FXLTdQOFBkeWMyZUpVLVVZaldpeklmTE5BeFFjYXlKeEdnOGpZSjZFc1JWbUhobzdsQWJMR3czRU8xaHM0RXRwMWpHOHhMQnFxbmhxbg?oc=5",
-      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzAyODRjNyIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPuKbhTwvdGV4dD4KICA8dGV4dCB4PSI1MCUiIHk9IjcyJSIgZG9taW5hbnQtYmFzZWxpbmU9Im1pZGRsZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZmZmZiIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIyMiIgbGV0dGVyLXNwYWNpbmc9IjEiPkZBVkkgTkVXUyDigKIgQ0xJTUEgTklURVLDk0k8L3RleHQ+Cjwvc3ZnPg=="
     },
     {
       "carimbo_ts": "20261209-000138",
@@ -12052,28 +12029,6 @@
       "arquivo_n": "20261208-012023_N_Variedades_Famosos.html",
       "url_original": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLUtaR0FfSXhIMFBwdmdsQ1AtVGZYdTJkQmRSbV9yY3FGRkI1Tl82SjdGTDdndlE4WUpmZnVVenRhUG5Jb21DRmdQNkczMWk4WFpLX0ZpWmlDYmxmSlhSRnptTWNMSFJQUDZiV1g4d3d5WjdBeVd3NjF6SUlQUGhZUFR3YXgzb19QREMxa21ENGl4cTZBSlN3YkllZFBjUTdvWXV4Z2NMOA?oc=5",
       "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2Q5NDZlZiIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfjq08L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIFZBUklFREFERVM8L3RleHQ+Cjwvc3ZnPg=="
-    },
-    {
-      "carimbo_ts": "20261208-011030",
-      "titulo": "Previsão do tempo hoje para Niterói (RJ): sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva - G1",
-      "fonte": "Notícias de Niterói (Icaraí, Região Oceânica e Centro)",
-      "categoria_id": "Niteroi",
-      "categoria_rotulo": "Niterói",
-      "icone": "🏙️",
-      "cor": "#0ea5e9",
-      "subtopico": "Cidade",
-      "tipo_artefato": "RN",
-      "data_fato_formatada": "08/12/2026 às 01h10",
-      "resenha_texto": "Previsão do tempo hoje para Niterói (RJ): sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva G1",
-      "pontos_chave": [
-        "Fato Central: Previsão do tempo hoje para Niterói (RJ): sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva - G1",
-        "Contexto: Previsão do tempo hoje para Niterói (RJ): sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva G1",
-        "Apuração publicada por Notícias de Niterói (Icaraí, Região Oceânica e Centro)."
-      ],
-      "arquivo_r": "20261208-011030_R_Niteroi_Cidade.html",
-      "arquivo_n": "20261208-011030_N_Niteroi_Cidade.html",
-      "url_original": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNajNlTHY0SEQtVEp4UFlpNjB3bHNfbC1ZaTdOT0lnbUpzQjZIYWlzYjZGa2NoU2ExVHY0MVVtVG90U2NyQ3A4QXE4ZEN2cUhuc0pZSnQ2Ml96Y1RhTGI5RU1uMWZRa19Sa2ZpX3VhMlRZa0hweFlDWmZwZWRvTXF0MlgyMFZROEY4emU5U3NJdjVWRHhqWnFWYzJWdFMwcUdVUzRuZ2Zrd2VYbWZ1TldabHYySXFkWkZMRzVoU3pIS01iYlR4Njh0dmhaTUlFT2IxeldRSVNEeTNMY1hqd1RYdXZwbmwySlM1TllIdWtTN2dXYmM4bll6Wm1GQW1tdHRaQzRWTENDYk5KZE1uUGhKd3AyNEVHWEFXZ3BWSThZU3NrZ9IBsAJBVV95cUxOSTBsMEVyQm80b1ZnNFBjZDNaT1RSNFNRa3ZtVDlwM0hRLVpZWFZUdEFNWTZwZnVsMlJ0aWM0SFF1UnNNc3NOd29EUzctSHNhMjYzVmJZQUVxZmdtQk03MmdKU1FWVEQyNUQ0RmVtZnBJU1hJcUw5bWRfWF9iRlU5YW5ZemZDV1RnWFlPdjRiVHQ2WUN5TF9ZaU1tSThteXVTamZyaFlncVhMWFJFalNFRkQtVHRrQVhoYkFmOWtHdTAydkRxRTQxczVuT3NiY3ZCams1YjkxRHJuQURYbktaY0EtZ0xVaFNNQWxyMC1DT2RBbjNpUDJVMG9KQld1eExmRDUyUzM1QUFLR19UTXNyTjZoSmV5bk9vLVFNWGlSNkNFc2VWX3NYZERfM1NqQWZu?oc=5",
-      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzBlYTVlOSIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfj5nvuI88L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIE5JVEVSw5NJPC90ZXh0Pgo8L3N2Zz4="
     },
     {
       "carimbo_ts": "20261208-005742",
