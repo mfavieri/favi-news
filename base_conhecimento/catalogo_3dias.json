@@ -1,25 +1,25 @@
 {
-  "atualizado_em": "09/12/2026 01:31:33",
-  "atualizado_iso": "2026-12-09T01:31:33.201366",
-  "proximo_giro_em": "09/12/2026 01:46:33",
-  "proximo_giro_iso": "2026-12-09T01:46:33.201366",
+  "atualizado_em": "09/12/2026 01:46:44",
+  "atualizado_iso": "2026-12-09T01:46:44.733091",
+  "proximo_giro_em": "09/12/2026 02:01:44",
+  "proximo_giro_iso": "2026-12-09T02:01:44.733091",
   "janela_dias": 7,
-  "total_itens": 871,
+  "total_itens": 873,
   "status_ciclo": {
     "estado": "concluido",
-    "verificado_em": "09/12/2026 01:31:33",
-    "hora_curta": "01:31",
-    "proximo_giro": "01:46",
-    "novas_paginas": 2,
+    "verificado_em": "09/12/2026 01:46:44",
+    "hora_curta": "01:46",
+    "proximo_giro": "02:01",
+    "novas_paginas": 3,
     "fontes_verificadas": 25,
-    "expurgados_ciclo": 2,
-    "total_ativas_3dias": 871,
-    "mensagem": "Giro 01:31 OK • +2 nova(s) página(s) coletada(s) • Próximo às 01:46"
+    "expurgados_ciclo": 0,
+    "total_ativas_3dias": 873,
+    "mensagem": "Giro 01:46 OK • +3 nova(s) página(s) coletada(s) • Próximo às 02:01"
   },
   "itens": [
     {
-      "carimbo_ts": "20261209-013113",
-      "titulo": "Niterói - RJ Agora: 22°C (Sol entre Nuvens • Sem Chuva (0 mm)) • Vento 6 km/h | Máx 28°C / Mín 21°C",
+      "carimbo_ts": "20261209-014625",
+      "titulo": "Niterói - RJ Agora: 21°C (Sol entre Nuvens • Sem Chuva (0 mm)) • Vento 6 km/h | Máx 28°C / Mín 21°C",
       "fonte": "Climatempo & Defesa Civil • Niterói - RJ",
       "categoria_id": "Clima",
       "categoria_rotulo": "Clima Niterói",
@@ -27,20 +27,42 @@
       "cor": "#0284c7",
       "subtopico": "Niteroi",
       "tipo_artefato": "R",
-      "data_fato_formatada": "09/12/2026 às 01h31",
-      "resenha_texto": "Estação Niterói registra agora 22°C (Sol entre Nuvens • Sem Chuva (0 mm)), sensação de 25°C, vento de 6 km/h e umidade de 96%. ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 6 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-09 23:59.",
+      "data_fato_formatada": "09/12/2026 às 01h46",
+      "resenha_texto": "Estação Niterói registra agora 21°C (Sol entre Nuvens • Sem Chuva (0 mm)), sensação de 25°C, vento de 6 km/h e umidade de 96%. ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 6 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-09 23:59.",
       "pontos_chave": [
-        "Agora na Estação Niterói: ⛅ 22°C (Sol entre Nuvens • Sem Chuva (0 mm)) — Vento 6 km/h, sensação 25°C e umidade 96%.",
+        "Agora na Estação Niterói: ⛅ 21°C (Sol entre Nuvens • Sem Chuva (0 mm)) — Vento 6 km/h, sensação 25°C e umidade 96%.",
         "Temperaturas Hoje em Niterói: Mínima de 21°C e Máxima de 28°C | Probabilidade residual de chuva: 65%.",
         "ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 6 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-09 23:59.",
         "📅 Previsão Amanhã (2026-12-10) em Niterói: ⛅ Variável — Mínima 22°C / Máxima 33°C (Chance de chuva: 33%)."
       ],
       "alerta_defesa_civil": "",
-      "arquivo_r": "20261209-013113_R_Clima_Niteroi.html",
-      "arquivo_n": "20261209-013113_N_Clima_Niteroi.html",
+      "arquivo_r": "20261209-014625_R_Clima_Niteroi.html",
+      "arquivo_n": "20261209-014625_N_Clima_Niteroi.html",
       "arquivo_a": "",
       "url_original": "https://www.climatempo.com.br/previsao-do-tempo/cidade/315/niteroi-rj",
-      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgODAwIDQyMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMjg0YzciLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMwMzY5YTEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgZmlsbD0idXJsKCNza3kpIiByeD0iMTYiLz4KICA8Y2lyY2xlIGN4PSI2ODAiIGN5PSI5MCIgcj0iMTEwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMTIiLz4KICA8dGV4dCB4PSI3NTIiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjYmFlNmZkIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjE5IiBsZXR0ZXItc3BhY2luZz0iMS4yIj7wn5ONIEVTVEHDh8ODTyBPRklDSUFMIOKAoiBOSVRFUsOTSSAtIFJKPC90ZXh0PgogIDx0ZXh0IHg9IjQ4IiB5PSIxNjQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iMTAwIj4yMsKwQzwvdGV4dD4KICA8dGV4dCB4PSIzMzAiIHk9IjEyNCIgZm9udC1zaXplPSI2MiI+4puFPC90ZXh0PgogIDx0ZXh0IHg9IjQxNSIgeT0iMTIwIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI1Ij5Tb2wgZW50cmUgTnV2ZW5zIOKAoiBTZW0gQ2h1PC90ZXh0PgogIDx0ZXh0IHg9IjQxNSIgeT0iMTU4IiBmaWxsPSIjZmRlMDQ3IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjIyIj5TZW5zYcOnw6NvIHTDqXJtaWNhOiAyNcKwQzwvdGV4dD4KICA8cmVjdCB4PSI0OCIgeT0iMjM2IiB3aWR0aD0iNzA0IiBoZWlnaHQ9IjEwNCIgcng9IjE2IiBmaWxsPSIjMGYxNzJhIiBmaWxsLW9wYWNpdHk9IjAuNjgiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLW9wYWNpdHk9IjAuMzUiLz4KICA8dGV4dCB4PSI4NiIgeT0iMjc0IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE3Ij5Nw41OIC8gTcOBWCBIT0pFPC90ZXh0PgogIDx0ZXh0IHg9Ijg2IiB5PSIzMTQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPuKshyAyMcKwQyAgLyAg4qyGIDI4wrBDPC90ZXh0PgogIDx0ZXh0IHg9IjM2MCIgeT0iMjc0IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE3Ij5DSEFOQ0UgREUgQ0hVVkE8L3RleHQ+CiAgPHRleHQgeD0iMzYwIiB5PSIzMTQiIGZpbGw9IiMzOGJkZjgiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPuKYlCA2NSU8L3RleHQ+CiAgPHRleHQgeD0iNTk1IiB5PSIyNzQiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMTciPlVNSURBREUgQVI8L3RleHQ+CiAgPHRleHQgeD0iNTk1IiB5PSIzMTQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPvCfkqcgOTYlPC90ZXh0Pgo8L3N2Zz4="
+      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgODAwIDQyMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMjg0YzciLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMwMzY5YTEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgZmlsbD0idXJsKCNza3kpIiByeD0iMTYiLz4KICA8Y2lyY2xlIGN4PSI2ODAiIGN5PSI5MCIgcj0iMTEwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMTIiLz4KICA8dGV4dCB4PSI3NTIiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjYmFlNmZkIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjE5IiBsZXR0ZXItc3BhY2luZz0iMS4yIj7wn5ONIEVTVEHDh8ODTyBPRklDSUFMIOKAoiBOSVRFUsOTSSAtIFJKPC90ZXh0PgogIDx0ZXh0IHg9IjQ4IiB5PSIxNjQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iMTAwIj4yMcKwQzwvdGV4dD4KICA8dGV4dCB4PSIzMzAiIHk9IjEyNCIgZm9udC1zaXplPSI2MiI+4puFPC90ZXh0PgogIDx0ZXh0IHg9IjQxNSIgeT0iMTIwIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI1Ij5Tb2wgZW50cmUgTnV2ZW5zIOKAoiBTZW0gQ2h1PC90ZXh0PgogIDx0ZXh0IHg9IjQxNSIgeT0iMTU4IiBmaWxsPSIjZmRlMDQ3IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjIyIj5TZW5zYcOnw6NvIHTDqXJtaWNhOiAyNcKwQzwvdGV4dD4KICA8cmVjdCB4PSI0OCIgeT0iMjM2IiB3aWR0aD0iNzA0IiBoZWlnaHQ9IjEwNCIgcng9IjE2IiBmaWxsPSIjMGYxNzJhIiBmaWxsLW9wYWNpdHk9IjAuNjgiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLW9wYWNpdHk9IjAuMzUiLz4KICA8dGV4dCB4PSI4NiIgeT0iMjc0IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE3Ij5Nw41OIC8gTcOBWCBIT0pFPC90ZXh0PgogIDx0ZXh0IHg9Ijg2IiB5PSIzMTQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPuKshyAyMcKwQyAgLyAg4qyGIDI4wrBDPC90ZXh0PgogIDx0ZXh0IHg9IjM2MCIgeT0iMjc0IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE3Ij5DSEFOQ0UgREUgQ0hVVkE8L3RleHQ+CiAgPHRleHQgeD0iMzYwIiB5PSIzMTQiIGZpbGw9IiMzOGJkZjgiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPuKYlCA2NSU8L3RleHQ+CiAgPHRleHQgeD0iNTk1IiB5PSIyNzQiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMTciPlVNSURBREUgQVI8L3RleHQ+CiAgPHRleHQgeD0iNTk1IiB5PSIzMTQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPvCfkqcgOTYlPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "carimbo_ts": "20261209-013203",
+      "titulo": "Ponte Rio-Niterói tem mais de 13 quilômetros sobre o mar e é uma das maiores do Hemisfério Sul - Imprensa 24h",
+      "fonte": "COR-Rio & Trânsito RJ",
+      "categoria_id": "Transito",
+      "categoria_rotulo": "Trânsito RJ",
+      "icone": "🚗",
+      "cor": "#ea580c",
+      "subtopico": "Rio",
+      "tipo_artefato": "RN",
+      "data_fato_formatada": "09/12/2026 às 01h32",
+      "resenha_texto": "Ponte Rio-Niterói tem mais de 13 quilômetros sobre o mar e é uma das maiores do Hemisfério Sul Imprensa 24h",
+      "pontos_chave": [
+        "Fato Central: Ponte Rio-Niterói tem mais de 13 quilômetros sobre o mar e é uma das maiores do Hemisfério Sul - Imprensa 24h",
+        "Contexto: Ponte Rio-Niterói tem mais de 13 quilômetros sobre o mar e é uma das maiores do Hemisfério Sul Imprensa 24h",
+        "Apuração publicada por COR-Rio & Trânsito RJ."
+      ],
+      "arquivo_r": "20261209-013203_R_Transito_Rio.html",
+      "arquivo_n": "20261209-013203_N_Transito_Rio.html",
+      "url_original": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZVhoLXczUVZJYVhiVURBbjhrenRCU0FGR1IwcW9aZi1HYndPdzRqOU95NzNkdzFTNkhzbjVJbXhNYUZjVkxsNzU2dlczVTFWNmJmNUFfTkhlQWtjZklKZFZnZVFOZ1lvaVhHUzRSRnRsMWQyTGhvU3BrYkNNNTU0Und0VDY4ZFAxUDhDeA?oc=5",
+      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2VhNTgwYyIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfmpc8L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIFRSw4JOU0lUTyBSSjwvdGV4dD4KPC9zdmc+"
     },
     {
       "carimbo_ts": "20261209-001652",
@@ -195,6 +217,29 @@
       "arquivo_n": "20261209-000842_N_Variedades_GastronomiaFestas.html",
       "url_original": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOakdLLVYwSUNaVVpmY1F1VzFGQUxycXBETHhEdDJJSGx3aHBTUVVEX1ViYkJyTEh2MW9QVFBFY1RnY2tfemJuLVRyakM0VTFJR0k3d0JHN1BUWG9kY0tfbWpXdTJHMnNmX1lBM01pVXA4ZUcyTG9fc1BqMDZhMlVZbmx2TW9POFRqbTIwNDdwSDdaVXJndU9sZmwxZVhkTjN5TXl4Um05ZmZPenUtNlN0amlkMFBOSGhsSGljSzk1SkVOaE9rVHc?oc=5",
       "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2Q5NDZlZiIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfjq08L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIFZBUklFREFERVM8L3RleHQ+Cjwvc3ZnPg=="
+    },
+    {
+      "carimbo_ts": "20261209-000359",
+      "titulo": "RS tem previsão de três dias de instabilidade com temporais, ventos fortes e chuva de quase 100 mm; confira - G1",
+      "fonte": "Alertas de Clima (MSN Clima & INMET RJ/Niterói)",
+      "categoria_id": "Clima",
+      "categoria_rotulo": "Clima Niterói",
+      "icone": "🚨",
+      "cor": "#ef4444",
+      "subtopico": "AlertaRJ",
+      "tipo_artefato": "A",
+      "data_fato_formatada": "09/12/2026 às 00h03",
+      "resenha_texto": "RS tem previsão de três dias de instabilidade com temporais, ventos fortes e chuva de quase 100 mm; confira G1",
+      "pontos_chave": [
+        "Fato Central: RS tem previsão de três dias de instabilidade com temporais, ventos fortes e chuva de quase 100 mm; confira - G1",
+        "Contexto: RS tem previsão de três dias de instabilidade com temporais, ventos fortes e chuva de quase 100 mm; confira G1",
+        "Apuração publicada por Alertas de Clima (MSN Clima & INMET RJ/Niterói)."
+      ],
+      "arquivo_a": "20261209-000359_A_Clima_AlertaRJ.html",
+      "arquivo_r": "20261209-000359_A_Clima_AlertaRJ.html",
+      "arquivo_n": "20261209-000359_A_Clima_AlertaRJ.html",
+      "url_original": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX3JtNFQ5amNKUG9pOHpLU1RsSzFnUjE1RloxSG9NQmJ5VjB3MXpfWlFQeURKeFZwOEctTy1jdEhQRzVGQ2szU21obHp3UjR4YzRLbllHazlQNWhreXBBWmhpSVpwT3B3a1luUXNmZUxYS0EyN1laWHp3S1BHNXRrdE9UZnZ0Z0pkMXppSjZzMndiRm9wM0Nj0gGmAUFVX3lxTE5DMmtjZmRBZVF2N25tck1hRlE1UEZhT1UyYzNuMmpjOF9wQzV5YVNvM0hsbkFNSmpCa3ZVbEJRdWg3SmJ2cTRNUlBwdnByUWtScHdsQ1NuU0gxY0JhOGJkZlByUDRwNGtXa3AyQ2V3UkJwUXhjVUUzNEJLR3cxOVR4MHltcjBPWWNhUllkVXJiMlB6Um5GNlRrRXcxbElvVFl0QVp5VVE?oc=5",
+      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzAyODRjNyIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPuKbhTwvdGV4dD4KICA8dGV4dCB4PSI1MCUiIHk9IjcyJSIgZG9taW5hbnQtYmFzZWxpbmU9Im1pZGRsZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZmZmZiIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIyMiIgbGV0dGVyLXNwYWNpbmc9IjEiPkZBVkkgTkVXUyDigKIgQ0xJTUEgTklURVLDk0k8L3RleHQ+Cjwvc3ZnPg=="
     },
     {
       "carimbo_ts": "20261209-000210",
