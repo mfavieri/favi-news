@@ -1,25 +1,25 @@
 {
-  "atualizado_em": "16/12/2026 02:32:03",
-  "atualizado_iso": "2026-12-16T02:32:03.368061",
-  "proximo_giro_em": "16/12/2026 02:47:03",
-  "proximo_giro_iso": "2026-12-16T02:47:03.368061",
+  "atualizado_em": "16/12/2026 02:46:45",
+  "atualizado_iso": "2026-12-16T02:46:45.663460",
+  "proximo_giro_em": "16/12/2026 03:01:45",
+  "proximo_giro_iso": "2026-12-16T03:01:45.663460",
   "janela_dias": 7,
   "total_itens": 933,
   "status_ciclo": {
     "estado": "concluido",
-    "verificado_em": "16/12/2026 02:32:03",
-    "hora_curta": "02:32",
-    "proximo_giro": "02:47",
-    "novas_paginas": 0,
+    "verificado_em": "16/12/2026 02:46:45",
+    "hora_curta": "02:46",
+    "proximo_giro": "03:01",
+    "novas_paginas": 1,
     "fontes_verificadas": 25,
-    "expurgados_ciclo": 0,
+    "expurgados_ciclo": 2,
     "total_ativas_3dias": 933,
-    "mensagem": "Giro 02:32 OK • sem novas páginas (25 fontes varridas) • Próximo às 02:47"
+    "mensagem": "Giro 02:46 OK • +1 nova(s) página(s) coletada(s) • Próximo às 03:01"
   },
   "itens": [
     {
-      "carimbo_ts": "20261216-023145",
-      "titulo": "Niterói - RJ Agora: 26°C (Chuva fraca • Sem Chuva (0 mm)) • Vento 4 km/h | Máx 30°C / Mín 24°C",
+      "carimbo_ts": "20261216-024628",
+      "titulo": "Niterói - RJ Agora: 26°C (Chuva fraca • Sem Chuva (0 mm)) • Vento 3 km/h | Máx 30°C / Mín 24°C",
       "fonte": "Climatempo & Defesa Civil • Niterói - RJ",
       "categoria_id": "Clima",
       "categoria_rotulo": "Clima Niterói",
@@ -27,20 +27,20 @@
       "cor": "#0284c7",
       "subtopico": "Niteroi",
       "tipo_artefato": "R",
-      "data_fato_formatada": "16/12/2026 às 02h31",
-      "resenha_texto": "Estação Niterói registra agora 26°C (Chuva fraca • Sem Chuva (0 mm)), sensação de 33°C, vento de 4 km/h e umidade de 92%. ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 4 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-16 23:59.",
+      "data_fato_formatada": "16/12/2026 às 02h46",
+      "resenha_texto": "Estação Niterói registra agora 26°C (Chuva fraca • Sem Chuva (0 mm)), sensação de 33°C, vento de 3 km/h e umidade de 93%. ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 3 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-16 23:59.",
       "pontos_chave": [
-        "Agora na Estação Niterói: ☁️ 26°C (Chuva fraca • Sem Chuva (0 mm)) — Vento 4 km/h, sensação 33°C e umidade 92%.",
+        "Agora na Estação Niterói: ☁️ 26°C (Chuva fraca • Sem Chuva (0 mm)) — Vento 3 km/h, sensação 33°C e umidade 93%.",
         "Temperaturas Hoje em Niterói: Mínima de 24°C e Máxima de 30°C | Probabilidade residual de chuva: 97%.",
-        "ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 4 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-16 23:59.",
+        "ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 3 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-16 23:59.",
         "📅 Previsão Amanhã (2026-12-17) em Niterói: ⛈️ Tempestade com Raios — Mínima 23°C / Máxima 25°C (Chance de chuva: 98%)."
       ],
       "alerta_defesa_civil": "",
-      "arquivo_r": "20261216-023145_R_Clima_Niteroi.html",
-      "arquivo_n": "20261216-023145_N_Clima_Niteroi.html",
+      "arquivo_r": "20261216-024628_R_Clima_Niteroi.html",
+      "arquivo_n": "20261216-024628_N_Clima_Niteroi.html",
       "arquivo_a": "",
       "url_original": "https://www.climatempo.com.br/previsao-do-tempo/cidade/315/niteroi-rj",
-      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgODAwIDQyMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMjg0YzciLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMwMzY5YTEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgZmlsbD0idXJsKCNza3kpIiByeD0iMTYiLz4KICA8Y2lyY2xlIGN4PSI2ODAiIGN5PSI5MCIgcj0iMTEwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMTIiLz4KICA8dGV4dCB4PSI3NTIiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjYmFlNmZkIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjE5IiBsZXR0ZXItc3BhY2luZz0iMS4yIj7wn5ONIEVTVEHDh8ODTyBPRklDSUFMIOKAoiBOSVRFUsOTSSAtIFJKPC90ZXh0PgogIDx0ZXh0IHg9IjQ4IiB5PSIxNjQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iMTAwIj4yNsKwQzwvdGV4dD4KICA8dGV4dCB4PSIzMzAiIHk9IjEyNCIgZm9udC1zaXplPSI2MiI+4piB77iPPC90ZXh0PgogIDx0ZXh0IHg9IjQxNSIgeT0iMTIwIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI1Ij5DaHV2YSBmcmFjYSDigKIgU2VtIENodXZhICgwPC90ZXh0PgogIDx0ZXh0IHg9IjQxNSIgeT0iMTU4IiBmaWxsPSIjZmRlMDQ3IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjIyIj5TZW5zYcOnw6NvIHTDqXJtaWNhOiAzM8KwQzwvdGV4dD4KICA8cmVjdCB4PSI0OCIgeT0iMjM2IiB3aWR0aD0iNzA0IiBoZWlnaHQ9IjEwNCIgcng9IjE2IiBmaWxsPSIjMGYxNzJhIiBmaWxsLW9wYWNpdHk9IjAuNjgiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLW9wYWNpdHk9IjAuMzUiLz4KICA8dGV4dCB4PSI4NiIgeT0iMjc0IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE3Ij5Nw41OIC8gTcOBWCBIT0pFPC90ZXh0PgogIDx0ZXh0IHg9Ijg2IiB5PSIzMTQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPuKshyAyNMKwQyAgLyAg4qyGIDMwwrBDPC90ZXh0PgogIDx0ZXh0IHg9IjM2MCIgeT0iMjc0IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE3Ij5DSEFOQ0UgREUgQ0hVVkE8L3RleHQ+CiAgPHRleHQgeD0iMzYwIiB5PSIzMTQiIGZpbGw9IiMzOGJkZjgiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPuKYlCA5NyU8L3RleHQ+CiAgPHRleHQgeD0iNTk1IiB5PSIyNzQiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMTciPlVNSURBREUgQVI8L3RleHQ+CiAgPHRleHQgeD0iNTk1IiB5PSIzMTQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPvCfkqcgOTIlPC90ZXh0Pgo8L3N2Zz4="
+      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgODAwIDQyMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMjg0YzciLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMwMzY5YTEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgZmlsbD0idXJsKCNza3kpIiByeD0iMTYiLz4KICA8Y2lyY2xlIGN4PSI2ODAiIGN5PSI5MCIgcj0iMTEwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMTIiLz4KICA8dGV4dCB4PSI3NTIiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjYmFlNmZkIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjE5IiBsZXR0ZXItc3BhY2luZz0iMS4yIj7wn5ONIEVTVEHDh8ODTyBPRklDSUFMIOKAoiBOSVRFUsOTSSAtIFJKPC90ZXh0PgogIDx0ZXh0IHg9IjQ4IiB5PSIxNjQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iMTAwIj4yNsKwQzwvdGV4dD4KICA8dGV4dCB4PSIzMzAiIHk9IjEyNCIgZm9udC1zaXplPSI2MiI+4piB77iPPC90ZXh0PgogIDx0ZXh0IHg9IjQxNSIgeT0iMTIwIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI1Ij5DaHV2YSBmcmFjYSDigKIgU2VtIENodXZhICgwPC90ZXh0PgogIDx0ZXh0IHg9IjQxNSIgeT0iMTU4IiBmaWxsPSIjZmRlMDQ3IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjIyIj5TZW5zYcOnw6NvIHTDqXJtaWNhOiAzM8KwQzwvdGV4dD4KICA8cmVjdCB4PSI0OCIgeT0iMjM2IiB3aWR0aD0iNzA0IiBoZWlnaHQ9IjEwNCIgcng9IjE2IiBmaWxsPSIjMGYxNzJhIiBmaWxsLW9wYWNpdHk9IjAuNjgiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLW9wYWNpdHk9IjAuMzUiLz4KICA8dGV4dCB4PSI4NiIgeT0iMjc0IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE3Ij5Nw41OIC8gTcOBWCBIT0pFPC90ZXh0PgogIDx0ZXh0IHg9Ijg2IiB5PSIzMTQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPuKshyAyNMKwQyAgLyAg4qyGIDMwwrBDPC90ZXh0PgogIDx0ZXh0IHg9IjM2MCIgeT0iMjc0IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE3Ij5DSEFOQ0UgREUgQ0hVVkE8L3RleHQ+CiAgPHRleHQgeD0iMzYwIiB5PSIzMTQiIGZpbGw9IiMzOGJkZjgiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPuKYlCA5NyU8L3RleHQ+CiAgPHRleHQgeD0iNTk1IiB5PSIyNzQiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMTciPlVNSURBREUgQVI8L3RleHQ+CiAgPHRleHQgeD0iNTk1IiB5PSIzMTQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPvCfkqcgOTMlPC90ZXh0Pgo8L3N2Zz4="
     },
     {
       "carimbo_ts": "20261216-015456",
@@ -1096,6 +1096,28 @@
       "arquivo_r": "20261215-204436_R_Variedades_Famosos.html",
       "arquivo_n": "20261215-204436_N_Variedades_Famosos.html",
       "url_original": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdDhNQ09tNEtVaWo4aVN3cjZxMmdZZDBkbDB0Unp6Qk5qeEJtd1VSbnJNQ0ZrQWN4bkJzdDZmQmo0U1psWnNhLXF2eHA1MTlGWF9kdDk5S0ZfQUtoVmYwUHR1MEJ1ZzhmZUJuVEIzWE5UYlRuQzhpRHpGdEw2bUE4VWFwaHE4ZXpROU1kX1ZzZzlCWVNQUUlnNGJubmZPU2FEZG1OZjI5MGk1cWQzNVVoR2hSdDY0RlpFVU10U2Q2YUZIUjMyZUdUUDd2SVlwMGs2aFZJT2pBdE5aZw?oc=5",
+      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2Q5NDZlZiIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfjq08L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIFZBUklFREFERVM8L3RleHQ+Cjwvc3ZnPg=="
+    },
+    {
+      "carimbo_ts": "20261215-203502",
+      "titulo": "Nelson Rubens é afastado do TV Fama após desentendimento com funcionários da RedeTV! - Observatório dos Famosos",
+      "fonte": "Fofocas, Famosos & Entretenimento",
+      "categoria_id": "Variedades",
+      "categoria_rotulo": "Variedades",
+      "icone": "🎭",
+      "cor": "#d946ef",
+      "subtopico": "Famosos",
+      "tipo_artefato": "RN",
+      "data_fato_formatada": "15/12/2026 às 20h35",
+      "resenha_texto": "Nelson Rubens é afastado do TV Fama após desentendimento com funcionários da RedeTV! Observatório dos Famosos",
+      "pontos_chave": [
+        "Fato Central: Nelson Rubens é afastado do TV Fama após desentendimento com funcionários da RedeTV! - Observatório dos Famosos",
+        "Contexto: Nelson Rubens é afastado do TV Fama após desentendimento com funcionários da RedeTV! Observatório dos Famosos",
+        "Apuração publicada por Fofocas, Famosos & Entretenimento."
+      ],
+      "arquivo_r": "20261215-203502_R_Variedades_Famosos.html",
+      "arquivo_n": "20261215-203502_N_Variedades_Famosos.html",
+      "url_original": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaU1ScUVvRnkzdUc5Si00a2N0Z0N1T3o1WHp6bjhvVFRJcXAxaW9IV283UnBiSURvbWNPVWtIQlp0MkdhUU5lam02YWd5UURZMzBkZUdnekV4OU5lUVFtN2pVZTJnY2hkNzBkZEhpLUZRbWVfcmE5eFRDRFI4c25nUThuWUlGMjQxYXhnQXNtLUZ6d0djaGZLTi01VG81T1hheF9QR2VjZmM5eTZfNmFqN2QwZzNOal95SWZIWWppbERRM2p1V1ZLZA?oc=5",
       "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2Q5NDZlZiIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfjq08L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIFZBUklFREFERVM8L3RleHQ+Cjwvc3ZnPg=="
     },
     {
@@ -18367,28 +18389,6 @@
       "arquivo_n": "20261214-030500_N_Saude_BemEstar.html",
       "url_original": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdGhvaW1CTldaTXZLWFBrMHpHUHlReE12MEMxcG9fNGowTlI5LVR5ZEs5a2VuSlljcWUzU2NrdW0zWHRjNEo2R2Nhd00wd0Z4c1hvV2pVTUdocUZtNVZmNXpudU9hMUxqZm42N1pSc2hSMmVQcTdBdkNFT3dJNHRiZXpvTWdfVHAyNFRYUXBEdEo1ekd4UnMxV0hDd3dqdzRBNmFhdWhmYnhRWFZva3Nycm8yZnlWN0dNRE96Q0Q2U0VjbUVrZEZEUNIB1wFBVV95cUxNSkJiLUtfS3VHQTE4RUVlVGxZSTVHLVZWLXdJM0dpejdmTjVSdFhsRldlUDRISWZxUGVmNE1tOEVnems0bzl2d2ZwbWpZU2V4NGJTSnNvOFF0bW5WX3J6WVZGMnE4RmYxNl9odUFMRDNaY1ZSTEpsLWVWZDI5eWhQOEQ5RllfcWl6cTVZVEpVWDdSZWJ4M3B2c1h2ME1ldmYyWEVwUW80TFpkTmNJT255amxmaktMTVdUUXlJZ0dUOExIQUphTmY2dlAyZjZ0NTBqZWV4U3lFTQ?oc=5",
       "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2UxMWQ0OCIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfqbo8L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIFNBw5pERTwvdGV4dD4KPC9zdmc+"
-    },
-    {
-      "carimbo_ts": "20261214-024135",
-      "titulo": "Saiba quem venceu a edição de 2026 do ‘Dança dos Famosos’ - Mais Novela",
-      "fonte": "Fofocas, Famosos & Entretenimento",
-      "categoria_id": "Variedades",
-      "categoria_rotulo": "Variedades",
-      "icone": "🎭",
-      "cor": "#d946ef",
-      "subtopico": "Famosos",
-      "tipo_artefato": "RN",
-      "data_fato_formatada": "14/12/2026 às 02h41",
-      "resenha_texto": "Saiba quem venceu a edição de 2026 do ‘Dança dos Famosos’ Mais Novela",
-      "pontos_chave": [
-        "Fato Central: Saiba quem venceu a edição de 2026 do ‘Dança dos Famosos’ - Mais Novela",
-        "Contexto: Saiba quem venceu a edição de 2026 do ‘Dança dos Famosos’ Mais Novela",
-        "Apuração publicada por Fofocas, Famosos & Entretenimento."
-      ],
-      "arquivo_r": "20261214-024135_R_Variedades_Famosos.html",
-      "arquivo_n": "20261214-024135_N_Variedades_Famosos.html",
-      "url_original": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjYzb3otYzlCZHREZ0ZxcDdESUQtSHBZbE01ZjR0djNWbXBkc0dSb0RNVVd4QTB6a0FheUpseWc4cEtLSXJXdFJhYXVUUjNOb1VfMmpoSHlPenRQOEJ3azREMjJhdTl5bkRXTlFIYUtxN0lHNVA1ZlJNSV9qZnRjQUtlZjgtekhLVUFndU5tcVBFdlpUVXNJYmVB?oc=5",
-      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2Q5NDZlZiIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfjq08L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIFZBUklFREFERVM8L3RleHQ+Cjwvc3ZnPg=="
     },
     {
       "carimbo_ts": "20261213-211123",
