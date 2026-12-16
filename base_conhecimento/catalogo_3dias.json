@@ -1,25 +1,25 @@
 {
-  "atualizado_em": "16/12/2026 03:02:09",
-  "atualizado_iso": "2026-12-16T03:02:09.992817",
-  "proximo_giro_em": "16/12/2026 03:17:09",
-  "proximo_giro_iso": "2026-12-16T03:17:09.992817",
+  "atualizado_em": "16/12/2026 03:16:54",
+  "atualizado_iso": "2026-12-16T03:16:54.585639",
+  "proximo_giro_em": "16/12/2026 03:31:54",
+  "proximo_giro_iso": "2026-12-16T03:31:54.585639",
   "janela_dias": 7,
-  "total_itens": 933,
+  "total_itens": 932,
   "status_ciclo": {
     "estado": "concluido",
-    "verificado_em": "16/12/2026 03:02:09",
-    "hora_curta": "03:02",
-    "proximo_giro": "03:17",
+    "verificado_em": "16/12/2026 03:16:54",
+    "hora_curta": "03:16",
+    "proximo_giro": "03:31",
     "novas_paginas": 0,
     "fontes_verificadas": 25,
-    "expurgados_ciclo": 0,
-    "total_ativas_3dias": 933,
-    "mensagem": "Giro 03:02 OK • sem novas páginas (25 fontes varridas) • Próximo às 03:17"
+    "expurgados_ciclo": 2,
+    "total_ativas_3dias": 932,
+    "mensagem": "Giro 03:16 OK • sem novas páginas (25 fontes varridas) • Próximo às 03:31"
   },
   "itens": [
     {
-      "carimbo_ts": "20261216-030151",
-      "titulo": "Niterói - RJ Agora: 26°C (Chuva fraca • Sem Chuva (0 mm)) • Vento 2 km/h | Máx 30°C / Mín 24°C",
+      "carimbo_ts": "20261216-031635",
+      "titulo": "Niterói - RJ Agora: 26°C (Chuva fraca • Sem Chuva (0 mm)) • Vento 1 km/h | Máx 30°C / Mín 24°C",
       "fonte": "Climatempo & Defesa Civil • Niterói - RJ",
       "categoria_id": "Clima",
       "categoria_rotulo": "Clima Niterói",
@@ -27,20 +27,20 @@
       "cor": "#0284c7",
       "subtopico": "Niteroi",
       "tipo_artefato": "R",
-      "data_fato_formatada": "16/12/2026 às 03h01",
-      "resenha_texto": "Estação Niterói registra agora 26°C (Chuva fraca • Sem Chuva (0 mm)), sensação de 33°C, vento de 2 km/h e umidade de 93%. ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 2 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-16 23:59.",
+      "data_fato_formatada": "16/12/2026 às 03h16",
+      "resenha_texto": "Estação Niterói registra agora 26°C (Chuva fraca • Sem Chuva (0 mm)), sensação de 33°C, vento de 1 km/h e umidade de 94%. ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 1 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-16 23:59.",
       "pontos_chave": [
-        "Agora na Estação Niterói: ☁️ 26°C (Chuva fraca • Sem Chuva (0 mm)) — Vento 2 km/h, sensação 33°C e umidade 93%.",
+        "Agora na Estação Niterói: ☁️ 26°C (Chuva fraca • Sem Chuva (0 mm)) — Vento 1 km/h, sensação 33°C e umidade 94%.",
         "Temperaturas Hoje em Niterói: Mínima de 24°C e Máxima de 30°C | Probabilidade residual de chuva: 97%.",
-        "ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 2 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-16 23:59.",
+        "ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 1 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-16 23:59.",
         "📅 Previsão Amanhã (2026-12-17) em Niterói: ⛈️ Tempestade com Raios — Mínima 23°C / Máxima 25°C (Chance de chuva: 98%)."
       ],
       "alerta_defesa_civil": "",
-      "arquivo_r": "20261216-030151_R_Clima_Niteroi.html",
-      "arquivo_n": "20261216-030151_N_Clima_Niteroi.html",
+      "arquivo_r": "20261216-031635_R_Clima_Niteroi.html",
+      "arquivo_n": "20261216-031635_N_Clima_Niteroi.html",
       "arquivo_a": "",
       "url_original": "https://www.climatempo.com.br/previsao-do-tempo/cidade/315/niteroi-rj",
-      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgODAwIDQyMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMjg0YzciLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMwMzY5YTEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgZmlsbD0idXJsKCNza3kpIiByeD0iMTYiLz4KICA8Y2lyY2xlIGN4PSI2ODAiIGN5PSI5MCIgcj0iMTEwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMTIiLz4KICA8dGV4dCB4PSI3NTIiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjYmFlNmZkIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjE5IiBsZXR0ZXItc3BhY2luZz0iMS4yIj7wn5ONIEVTVEHDh8ODTyBPRklDSUFMIOKAoiBOSVRFUsOTSSAtIFJKPC90ZXh0PgogIDx0ZXh0IHg9IjQ4IiB5PSIxNjQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iMTAwIj4yNsKwQzwvdGV4dD4KICA8dGV4dCB4PSIzMzAiIHk9IjEyNCIgZm9udC1zaXplPSI2MiI+4piB77iPPC90ZXh0PgogIDx0ZXh0IHg9IjQxNSIgeT0iMTIwIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI1Ij5DaHV2YSBmcmFjYSDigKIgU2VtIENodXZhICgwPC90ZXh0PgogIDx0ZXh0IHg9IjQxNSIgeT0iMTU4IiBmaWxsPSIjZmRlMDQ3IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjIyIj5TZW5zYcOnw6NvIHTDqXJtaWNhOiAzM8KwQzwvdGV4dD4KICA8cmVjdCB4PSI0OCIgeT0iMjM2IiB3aWR0aD0iNzA0IiBoZWlnaHQ9IjEwNCIgcng9IjE2IiBmaWxsPSIjMGYxNzJhIiBmaWxsLW9wYWNpdHk9IjAuNjgiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLW9wYWNpdHk9IjAuMzUiLz4KICA8dGV4dCB4PSI4NiIgeT0iMjc0IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE3Ij5Nw41OIC8gTcOBWCBIT0pFPC90ZXh0PgogIDx0ZXh0IHg9Ijg2IiB5PSIzMTQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPuKshyAyNMKwQyAgLyAg4qyGIDMwwrBDPC90ZXh0PgogIDx0ZXh0IHg9IjM2MCIgeT0iMjc0IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE3Ij5DSEFOQ0UgREUgQ0hVVkE8L3RleHQ+CiAgPHRleHQgeD0iMzYwIiB5PSIzMTQiIGZpbGw9IiMzOGJkZjgiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPuKYlCA5NyU8L3RleHQ+CiAgPHRleHQgeD0iNTk1IiB5PSIyNzQiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMTciPlVNSURBREUgQVI8L3RleHQ+CiAgPHRleHQgeD0iNTk1IiB5PSIzMTQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPvCfkqcgOTMlPC90ZXh0Pgo8L3N2Zz4="
+      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgODAwIDQyMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMjg0YzciLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMwMzY5YTEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgZmlsbD0idXJsKCNza3kpIiByeD0iMTYiLz4KICA8Y2lyY2xlIGN4PSI2ODAiIGN5PSI5MCIgcj0iMTEwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMTIiLz4KICA8dGV4dCB4PSI3NTIiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjYmFlNmZkIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjE5IiBsZXR0ZXItc3BhY2luZz0iMS4yIj7wn5ONIEVTVEHDh8ODTyBPRklDSUFMIOKAoiBOSVRFUsOTSSAtIFJKPC90ZXh0PgogIDx0ZXh0IHg9IjQ4IiB5PSIxNjQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iMTAwIj4yNsKwQzwvdGV4dD4KICA8dGV4dCB4PSIzMzAiIHk9IjEyNCIgZm9udC1zaXplPSI2MiI+4piB77iPPC90ZXh0PgogIDx0ZXh0IHg9IjQxNSIgeT0iMTIwIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI1Ij5DaHV2YSBmcmFjYSDigKIgU2VtIENodXZhICgwPC90ZXh0PgogIDx0ZXh0IHg9IjQxNSIgeT0iMTU4IiBmaWxsPSIjZmRlMDQ3IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjIyIj5TZW5zYcOnw6NvIHTDqXJtaWNhOiAzM8KwQzwvdGV4dD4KICA8cmVjdCB4PSI0OCIgeT0iMjM2IiB3aWR0aD0iNzA0IiBoZWlnaHQ9IjEwNCIgcng9IjE2IiBmaWxsPSIjMGYxNzJhIiBmaWxsLW9wYWNpdHk9IjAuNjgiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLW9wYWNpdHk9IjAuMzUiLz4KICA8dGV4dCB4PSI4NiIgeT0iMjc0IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE3Ij5Nw41OIC8gTcOBWCBIT0pFPC90ZXh0PgogIDx0ZXh0IHg9Ijg2IiB5PSIzMTQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPuKshyAyNMKwQyAgLyAg4qyGIDMwwrBDPC90ZXh0PgogIDx0ZXh0IHg9IjM2MCIgeT0iMjc0IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE3Ij5DSEFOQ0UgREUgQ0hVVkE8L3RleHQ+CiAgPHRleHQgeD0iMzYwIiB5PSIzMTQiIGZpbGw9IiMzOGJkZjgiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPuKYlCA5NyU8L3RleHQ+CiAgPHRleHQgeD0iNTk1IiB5PSIyNzQiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMTciPlVNSURBREUgQVI8L3RleHQ+CiAgPHRleHQgeD0iNTk1IiB5PSIzMTQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPvCfkqcgOTQlPC90ZXh0Pgo8L3N2Zz4="
     },
     {
       "carimbo_ts": "20261216-015456",
@@ -18344,28 +18344,6 @@
       "arquivo_r": "20261214-035503_R_Variedades_GastronomiaFestas.html",
       "arquivo_n": "20261214-035503_N_Variedades_GastronomiaFestas.html",
       "url_original": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQblJLbFJFQ3hKaUdycDZQcW1NazNoTGcyT19FUVhPcEJkNFE3cFc2VlF4XzVfTkxfRURZNjMtYXlMc05RSmdzSnRYaFBBemQ1LWhDV0llZGgzWjVZeS1oSGh2bkdaOWlVY2JXTUtsa0hSSldFektUbjR5UUtveUlVcF9pMVZLQmd1VnJ1ejVNdU1fYUFYanFVcW9iUkFlRGNyenN0WUVVM3F4NmlNRDN2RjRTWjc4UkE?oc=5",
-      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2Q5NDZlZiIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfjq08L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIFZBUklFREFERVM8L3RleHQ+Cjwvc3ZnPg=="
-    },
-    {
-      "carimbo_ts": "20261214-030627",
-      "titulo": "Adega Duas Nações recebe reconhecimento como patrimônio cultural do Rio - MAUÁ AGORA!",
-      "fonte": "Gastronomia, Festas & Eventos (Rio & Niterói)",
-      "categoria_id": "Variedades",
-      "categoria_rotulo": "Variedades",
-      "icone": "🎭",
-      "cor": "#d946ef",
-      "subtopico": "GastronomiaFestas",
-      "tipo_artefato": "RN",
-      "data_fato_formatada": "14/12/2026 às 03h06",
-      "resenha_texto": "Adega Duas Nações recebe reconhecimento como patrimônio cultural do Rio MAUÁ AGORA!",
-      "pontos_chave": [
-        "Fato Central: Adega Duas Nações recebe reconhecimento como patrimônio cultural do Rio - MAUÁ AGORA!",
-        "Contexto: Adega Duas Nações recebe reconhecimento como patrimônio cultural do Rio MAUÁ AGORA!",
-        "Apuração publicada por Gastronomia, Festas & Eventos (Rio & Niterói)."
-      ],
-      "arquivo_r": "20261214-030627_R_Variedades_GastronomiaFestas.html",
-      "arquivo_n": "20261214-030627_N_Variedades_GastronomiaFestas.html",
-      "url_original": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ1BuRDRNZWhTdzd3YUFXdXV0bGZyTm54UXotSnN1eVRWMi0zeEk3OXpocC1xY2ZHU2VtYnlhejZHTU1lYjAxcmFpYWtfU2xrT0ZYUVN6d09pTGViTEwxOVBuNmFzVGlpRmd0a0lzTkw1WXdZeVh0THk4VEVUWk1mWnU2cW8zYjJSZEZxd01pclhrY3ZjdXpqbFd0T2NmNnVEZENGenhoRzFrZFVFWTdWMjlSVWvSAbQBQVVfeXFMT0NQbkQ0TWVoU3c3d2FBV3V1dGxmck5ueFF6LUpzdXlUVjItM3hJNzl6aHAtcWNmR1NlbWJ5YXo2R01NZWIwMXJhaWFrX1Nsa09GWFFTendPaUxlYkxMMTlQbjZhc1RpaUZndGtJc05MNVl3WXlYdEx5OFRFVFpNZlp1NnFvM2IyUmRGcXdNaXJYa2N2Y3V6amxXdE9jZjZ1RGRDRnp4aEcxa2RVRVk3VjI5UlVr?oc=5",
       "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2Q5NDZlZiIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfjq08L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIFZBUklFREFERVM8L3RleHQ+Cjwvc3ZnPg=="
     },
     {
