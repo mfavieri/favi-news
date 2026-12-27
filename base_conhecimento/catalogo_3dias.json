@@ -1,25 +1,25 @@
 {
-  "atualizado_em": "27/12/2026 05:32:22",
-  "atualizado_iso": "2026-12-27T05:32:22.471283",
-  "proximo_giro_em": "27/12/2026 05:47:22",
-  "proximo_giro_iso": "2026-12-27T05:47:22.471283",
+  "atualizado_em": "27/12/2026 05:46:58",
+  "atualizado_iso": "2026-12-27T05:46:58.501474",
+  "proximo_giro_em": "27/12/2026 06:01:58",
+  "proximo_giro_iso": "2026-12-27T06:01:58.501474",
   "janela_dias": 7,
-  "total_itens": 537,
+  "total_itens": 540,
   "status_ciclo": {
     "estado": "concluido",
-    "verificado_em": "27/12/2026 05:32:22",
-    "hora_curta": "05:32",
-    "proximo_giro": "05:47",
-    "novas_paginas": 2,
+    "verificado_em": "27/12/2026 05:46:58",
+    "hora_curta": "05:46",
+    "proximo_giro": "06:01",
+    "novas_paginas": 7,
     "fontes_verificadas": 25,
-    "expurgados_ciclo": 2,
-    "total_ativas_3dias": 537,
-    "mensagem": "Giro 05:32 OK • +2 nova(s) página(s) coletada(s) • Próximo às 05:47"
+    "expurgados_ciclo": 4,
+    "total_ativas_3dias": 540,
+    "mensagem": "Giro 05:46 OK • +7 nova(s) página(s) coletada(s) • Próximo às 06:01"
   },
   "itens": [
     {
-      "carimbo_ts": "20261227-053207",
-      "titulo": "Niterói - RJ Agora: 27°C (Sol e Céu Limpo • Sem Chuva (0 mm)) • Vento 8 km/h | Máx 36°C / Mín 27°C",
+      "carimbo_ts": "20261227-054638",
+      "titulo": "Niterói - RJ Agora: 28°C (Sol e Céu Limpo • Sem Chuva (0 mm)) • Vento 8 km/h | Máx 36°C / Mín 27°C",
       "fonte": "Climatempo & Defesa Civil • Niterói - RJ",
       "categoria_id": "Clima",
       "categoria_rotulo": "Clima Niterói",
@@ -27,20 +27,65 @@
       "cor": "#0284c7",
       "subtopico": "Niteroi",
       "tipo_artefato": "R",
-      "data_fato_formatada": "27/12/2026 às 05h32",
-      "resenha_texto": "Estação Niterói registra agora 27°C (Sol e Céu Limpo • Sem Chuva (0 mm)), sensação de 32°C, vento de 8 km/h e umidade de 76%. ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 8 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-27 23:59.",
+      "data_fato_formatada": "27/12/2026 às 05h46",
+      "resenha_texto": "Estação Niterói registra agora 28°C (Sol e Céu Limpo • Sem Chuva (0 mm)), sensação de 32°C, vento de 8 km/h e umidade de 75%. ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 8 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-27 23:59.",
       "pontos_chave": [
-        "Agora na Estação Niterói: ☀️ 27°C (Sol e Céu Limpo • Sem Chuva (0 mm)) — Vento 8 km/h, sensação 32°C e umidade 76%.",
+        "Agora na Estação Niterói: ☀️ 28°C (Sol e Céu Limpo • Sem Chuva (0 mm)) — Vento 8 km/h, sensação 32°C e umidade 75%.",
         "Temperaturas Hoje em Niterói: Mínima de 27°C e Máxima de 36°C | Probabilidade residual de chuva: 43%.",
         "ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 8 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-27 23:59.",
         "📅 Previsão Amanhã (2026-12-28) em Niterói: 🌦️ Garoa Leve — Mínima 26°C / Máxima 32°C (Chance de chuva: 96%)."
       ],
       "alerta_defesa_civil": "",
-      "arquivo_r": "20261227-053207_R_Clima_Niteroi.html",
-      "arquivo_n": "20261227-053207_N_Clima_Niteroi.html",
+      "arquivo_r": "20261227-054638_R_Clima_Niteroi.html",
+      "arquivo_n": "20261227-054638_N_Clima_Niteroi.html",
       "arquivo_a": "",
       "url_original": "https://www.climatempo.com.br/previsao-do-tempo/cidade/315/niteroi-rj",
-      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgODAwIDQyMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMjg0YzciLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMwMzY5YTEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgZmlsbD0idXJsKCNza3kpIiByeD0iMTYiLz4KICA8Y2lyY2xlIGN4PSI2ODAiIGN5PSI5MCIgcj0iMTEwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMTIiLz4KICA8dGV4dCB4PSI3NTIiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjYmFlNmZkIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjE5IiBsZXR0ZXItc3BhY2luZz0iMS4yIj7wn5ONIEVTVEHDh8ODTyBPRklDSUFMIOKAoiBOSVRFUsOTSSAtIFJKPC90ZXh0PgogIDx0ZXh0IHg9IjQ4IiB5PSIxNjQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iMTAwIj4yN8KwQzwvdGV4dD4KICA8dGV4dCB4PSIzMzAiIHk9IjEyNCIgZm9udC1zaXplPSI2MiI+4piA77iPPC90ZXh0PgogIDx0ZXh0IHg9IjQxNSIgeT0iMTIwIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI1Ij5Tb2wgZSBDw6l1IExpbXBvIOKAoiBTZW0gQ2h1djwvdGV4dD4KICA8dGV4dCB4PSI0MTUiIHk9IjE1OCIgZmlsbD0iI2ZkZTA0NyIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIyMiI+U2Vuc2HDp8OjbyB0w6lybWljYTogMzLCsEM8L3RleHQ+CiAgPHJlY3QgeD0iNDgiIHk9IjIzNiIgd2lkdGg9IjcwNCIgaGVpZ2h0PSIxMDQiIHJ4PSIxNiIgZmlsbD0iIzBmMTcyYSIgZmlsbC1vcGFjaXR5PSIwLjY4IiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS1vcGFjaXR5PSIwLjM1Ii8+CiAgPHRleHQgeD0iODYiIHk9IjI3NCIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxNyI+TcONTiAvIE3DgVggSE9KRTwvdGV4dD4KICA8dGV4dCB4PSI4NiIgeT0iMzE0IiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI2Ij7irIcgMjfCsEMgIC8gIOKshiAzNsKwQzwvdGV4dD4KICA8dGV4dCB4PSIzNjAiIHk9IjI3NCIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxNyI+Q0hBTkNFIERFIENIVVZBPC90ZXh0PgogIDx0ZXh0IHg9IjM2MCIgeT0iMzE0IiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI2Ij7imJQgNDMlPC90ZXh0PgogIDx0ZXh0IHg9IjU5NSIgeT0iMjc0IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE3Ij5VTUlEQURFIEFSPC90ZXh0PgogIDx0ZXh0IHg9IjU5NSIgeT0iMzE0IiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI2Ij7wn5KnIDc2JTwvdGV4dD4KPC9zdmc+"
+      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgODAwIDQyMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMjg0YzciLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMwMzY5YTEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgZmlsbD0idXJsKCNza3kpIiByeD0iMTYiLz4KICA8Y2lyY2xlIGN4PSI2ODAiIGN5PSI5MCIgcj0iMTEwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMTIiLz4KICA8dGV4dCB4PSI3NTIiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjYmFlNmZkIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjE5IiBsZXR0ZXItc3BhY2luZz0iMS4yIj7wn5ONIEVTVEHDh8ODTyBPRklDSUFMIOKAoiBOSVRFUsOTSSAtIFJKPC90ZXh0PgogIDx0ZXh0IHg9IjQ4IiB5PSIxNjQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iMTAwIj4yOMKwQzwvdGV4dD4KICA8dGV4dCB4PSIzMzAiIHk9IjEyNCIgZm9udC1zaXplPSI2MiI+4piA77iPPC90ZXh0PgogIDx0ZXh0IHg9IjQxNSIgeT0iMTIwIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI1Ij5Tb2wgZSBDw6l1IExpbXBvIOKAoiBTZW0gQ2h1djwvdGV4dD4KICA8dGV4dCB4PSI0MTUiIHk9IjE1OCIgZmlsbD0iI2ZkZTA0NyIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIyMiI+U2Vuc2HDp8OjbyB0w6lybWljYTogMzLCsEM8L3RleHQ+CiAgPHJlY3QgeD0iNDgiIHk9IjIzNiIgd2lkdGg9IjcwNCIgaGVpZ2h0PSIxMDQiIHJ4PSIxNiIgZmlsbD0iIzBmMTcyYSIgZmlsbC1vcGFjaXR5PSIwLjY4IiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS1vcGFjaXR5PSIwLjM1Ii8+CiAgPHRleHQgeD0iODYiIHk9IjI3NCIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxNyI+TcONTiAvIE3DgVggSE9KRTwvdGV4dD4KICA8dGV4dCB4PSI4NiIgeT0iMzE0IiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI2Ij7irIcgMjfCsEMgIC8gIOKshiAzNsKwQzwvdGV4dD4KICA8dGV4dCB4PSIzNjAiIHk9IjI3NCIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxNyI+Q0hBTkNFIERFIENIVVZBPC90ZXh0PgogIDx0ZXh0IHg9IjM2MCIgeT0iMzE0IiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI2Ij7imJQgNDMlPC90ZXh0PgogIDx0ZXh0IHg9IjU5NSIgeT0iMjc0IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE3Ij5VTUlEQURFIEFSPC90ZXh0PgogIDx0ZXh0IHg9IjU5NSIgeT0iMzE0IiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI2Ij7wn5KnIDc1JTwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "carimbo_ts": "20261227-053429",
+      "titulo": "Réveillon 2027 em Copacabana: shows, horários e como chegar - Jornal SERRANOSSA",
+      "fonte": "Gastronomia, Festas & Eventos (Rio & Niterói)",
+      "categoria_id": "Variedades",
+      "categoria_rotulo": "Variedades",
+      "icone": "🎭",
+      "cor": "#d946ef",
+      "subtopico": "GastronomiaFestas",
+      "tipo_artefato": "RN",
+      "data_fato_formatada": "27/12/2026 às 05h34",
+      "resenha_texto": "Réveillon 2027 em Copacabana: shows, horários e como chegar Jornal SERRANOSSA",
+      "pontos_chave": [
+        "Fato Central: Réveillon 2027 em Copacabana: shows, horários e como chegar - Jornal SERRANOSSA",
+        "Contexto: Réveillon 2027 em Copacabana: shows, horários e como chegar Jornal SERRANOSSA",
+        "Apuração publicada por Gastronomia, Festas & Eventos (Rio & Niterói)."
+      ],
+      "arquivo_r": "20261227-053429_R_Variedades_GastronomiaFestas.html",
+      "arquivo_n": "20261227-053429_N_Variedades_GastronomiaFestas.html",
+      "url_original": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Eb3ZpdXJsTjBoZUdpZDM1UUpSbnBWcXp1TUZucWNtcVB4clZuN2pkSHR6RGt4bGc0RlIzUWpZS0htTnZkLXBPNnEwb0p1S013TDVNcEFaZC0zbEVKQVdQMGxBVjFXZw?oc=5",
+      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2Q5NDZlZiIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfjq08L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIFZBUklFREFERVM8L3RleHQ+Cjwvc3ZnPg=="
+    },
+    {
+      "carimbo_ts": "20261227-053000",
+      "titulo": "Último domingo do ano tem previsão de calor intenso pelo país e temporais localizados - UOL Notícias",
+      "fonte": "Alertas de Clima (MSN Clima & INMET RJ/Niterói)",
+      "categoria_id": "Clima",
+      "categoria_rotulo": "Clima Niterói",
+      "icone": "🚨",
+      "cor": "#ef4444",
+      "subtopico": "AlertaRJ",
+      "tipo_artefato": "A",
+      "data_fato_formatada": "27/12/2026 às 05h30",
+      "resenha_texto": "Último domingo do ano tem previsão de calor intenso pelo país e temporais localizados UOL Notícias",
+      "pontos_chave": [
+        "Fato Central: Último domingo do ano tem previsão de calor intenso pelo país e temporais localizados - UOL Notícias",
+        "Contexto: Último domingo do ano tem previsão de calor intenso pelo país e temporais localizados UOL Notícias",
+        "Apuração publicada por Alertas de Clima (MSN Clima & INMET RJ/Niterói)."
+      ],
+      "arquivo_a": "20261227-053000_A_Clima_AlertaRJ.html",
+      "arquivo_r": "20261227-053000_A_Clima_AlertaRJ.html",
+      "arquivo_n": "20261227-053000_A_Clima_AlertaRJ.html",
+      "url_original": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWktIVFhGM0RyOTRHZ2RzX3BhU3lMcHZ1M1E3WjdpRW5Bc0ZLY2FHYlRZcElIS1NXVGJqM0Y1WUU0Q0pZa0FhdzgybmxhVjg5UWZyWTdraUctaWJGRm5hcHJMdlVmUHBCNm9OUHlQcDBiMThtRjdjM2lmdkVFaDB6TkxLdEZJT3BFdi1NSXBPVGhlTERvWG9HaEY4MjVabHpVRXBiX3FBRTdoUTFkclpNMnduVWRNbXIzUnczWFdQS2VZSmtUV2Q4emJPRjBKb3F5YTk1ckVvS1FVbFFwUkE?oc=5",
+      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzAyODRjNyIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPuKbhTwvdGV4dD4KICA8dGV4dCB4PSI1MCUiIHk9IjcyJSIgZG9taW5hbnQtYmFzZWxpbmU9Im1pZGRsZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZmZmZiIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIyMiIgbGV0dGVyLXNwYWNpbmc9IjEiPkZBVkkgTkVXUyDigKIgQ0xJTUEgTklURVLDk0k8L3RleHQ+Cjwvc3ZnPg=="
     },
     {
       "carimbo_ts": "20261227-051702",
@@ -373,6 +418,28 @@
       "arquivo_n": "20261227-032833_N_Niteroi_Cidade.html",
       "url_original": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNamUxb3VVTkdvS3JnYnZ0MXJFczJLZGp1YkpEYUE2aHhVTkNhY2NxV29Fc29xLW45a2tBRmIzTEhGZk92T0pQcHVoRm04Tmw4VXNJSEFMMHdpd0JXeWdhRHBXTEh5WnJrdHZqOGZ4bGNoU0RGUGZDMk9yRkd0WFRvX2U0aHRMZlBUaFppN2FiZTZiTXF6bmJRVGxFdjVHbzNZNU53RXF3NEdpaDJ2Vnc4SGoyVjd5dHlFalpN?oc=5",
       "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzBlYTVlOSIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfj5nvuI88L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIE5JVEVSw5NJPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "carimbo_ts": "20261227-020000",
+      "titulo": "Famosos, mas sem grana: celebridades que enfrentaram crises financeiras em 2026 - R7 Entretenimento",
+      "fonte": "Fofocas, Famosos & Entretenimento",
+      "categoria_id": "Variedades",
+      "categoria_rotulo": "Variedades",
+      "icone": "🎭",
+      "cor": "#d946ef",
+      "subtopico": "Famosos",
+      "tipo_artefato": "RN",
+      "data_fato_formatada": "27/12/2026 às 02h00",
+      "resenha_texto": "Famosos, mas sem grana: celebridades que enfrentaram crises financeiras em 2026 R7 Entretenimento",
+      "pontos_chave": [
+        "Fato Central: Famosos, mas sem grana: celebridades que enfrentaram crises financeiras em 2026 - R7 Entretenimento",
+        "Contexto: Famosos, mas sem grana: celebridades que enfrentaram crises financeiras em 2026 R7 Entretenimento",
+        "Apuração publicada por Fofocas, Famosos & Entretenimento."
+      ],
+      "arquivo_r": "20261227-020000_R_Variedades_Famosos.html",
+      "arquivo_n": "20261227-020000_N_Variedades_Famosos.html",
+      "url_original": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUElVMnZfdzRSSWtHVExoMS0tcm9Xak9vSFNHa2hFaTlaakZ2QXJKVVJISXR5eG5tZGZ0dkRCWmtoRmJ5QmNteUJhdXU0WFpWbmxod2MwSFlGaWxIajRQdUxwTko2aFdiUTAyaF9NTS1vcG1SYWNXYTAtelZnRVBIVWl5dFhqNlRRNldiOHB5d2JXVHdKY0Fscm1TdmZoVXZQY1MwaTdUTGh5Y1pKdWJnazU3SWplZEFtZ1oycXk2S0hQME1CU1o5ZG5R?oc=5",
+      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2Q5NDZlZiIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfjq08L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIFZBUklFREFERVM8L3RleHQ+Cjwvc3ZnPg=="
     },
     {
       "carimbo_ts": "20261227-015458",
@@ -1649,6 +1716,28 @@
       "arquivo_n": "20261226-174332_N_Variedades_GastronomiaFestas.html",
       "url_original": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeXpCXzlXZVJwcGkweGtjMzBUOG9wVFBuZ2dOdDVoeEJPVDFvb3pjY3YtMVAtM2ZWTVZUSjJDajFuOUJUNVZDZm5VUVBOS1RtMlhjOVJjUUlNT01rSGwzdmQtc1ZfTUt4aEQ0SmNPd2FDVG9pR003ZXRGU2RCOG03X3RhZklnb0dpRTZSUnlNTWxocEJEOGRUYXBMMHdUYjlTR1J1ZzRQZUZoY2hKSDlmSnNqTHJQaXlzNkRSeVNIYm9LcXJWbEx6dWdDZGdwdTlCRXBV?oc=5",
       "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2Q5NDZlZiIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfjq08L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIFZBUklFREFERVM8L3RleHQ+Cjwvc3ZnPg=="
+    },
+    {
+      "carimbo_ts": "20261226-173857",
+      "titulo": "Volta das zebras ao BioParque do Rio após 11 anos: dois machos na Savana - Diário da Guanabara",
+      "fonte": "Notícias de Niterói (Icaraí, Região Oceânica e Centro)",
+      "categoria_id": "Niteroi",
+      "categoria_rotulo": "Niterói",
+      "icone": "🏙️",
+      "cor": "#0ea5e9",
+      "subtopico": "Cidade",
+      "tipo_artefato": "RN",
+      "data_fato_formatada": "26/12/2026 às 17h38",
+      "resenha_texto": "Volta das zebras ao BioParque do Rio após 11 anos: dois machos na Savana Diário da Guanabara",
+      "pontos_chave": [
+        "Fato Central: Volta das zebras ao BioParque do Rio após 11 anos: dois machos na Savana - Diário da Guanabara",
+        "Contexto: Volta das zebras ao BioParque do Rio após 11 anos: dois machos na Savana Diário da Guanabara",
+        "Apuração publicada por Notícias de Niterói (Icaraí, Região Oceânica e Centro)."
+      ],
+      "arquivo_r": "20261226-173857_R_Niteroi_Cidade.html",
+      "arquivo_n": "20261226-173857_N_Niteroi_Cidade.html",
+      "url_original": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSHpqNXBFb2pRdE9MSUI5a2FkdzVwSHpYZkFrRExEY2dTTDh2bm5CMVpBbG45WU5idEctVEJfRG5WYTlOQXVQZ0dDY0lCdVFsYVlmMnZ5NFJnTFN2TlNFZ0NxdGRCMkFfWVNKeXoyRmRWZTI4NmRPakdjWldRU2Y0YndBV3cwa3M4VE9uWm13?oc=5",
+      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzBlYTVlOSIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfj5nvuI88L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIE5JVEVSw5NJPC90ZXh0Pgo8L3N2Zz4="
     },
     {
       "carimbo_ts": "20261226-173405",
@@ -6556,26 +6645,26 @@
       "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2Q5NDZlZiIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfjq08L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIFZBUklFREFERVM8L3RleHQ+Cjwvc3ZnPg=="
     },
     {
-      "carimbo_ts": "20261226-053636",
-      "titulo": "Ensino fundamental municipal volta em 16 de fevereiro em Bento - NB Notícias",
-      "fonte": "Notícias de Niterói (Icaraí, Região Oceânica e Centro)",
-      "categoria_id": "Niteroi",
-      "categoria_rotulo": "Niterói",
-      "icone": "🏙️",
-      "cor": "#0ea5e9",
-      "subtopico": "Cidade",
+      "carimbo_ts": "20261226-052829",
+      "titulo": "Ponte Rio-Niterói deve ter 2 milhões de veículos nas festas; pico é no sábado, 26/12 - ABIH-RJ",
+      "fonte": "Gastronomia, Festas & Eventos (Rio & Niterói)",
+      "categoria_id": "Variedades",
+      "categoria_rotulo": "Variedades",
+      "icone": "🎭",
+      "cor": "#d946ef",
+      "subtopico": "GastronomiaFestas",
       "tipo_artefato": "RN",
-      "data_fato_formatada": "26/12/2026 às 05h36",
-      "resenha_texto": "Ensino fundamental municipal volta em 16 de fevereiro em Bento NB Notícias",
+      "data_fato_formatada": "26/12/2026 às 05h28",
+      "resenha_texto": "Ponte Rio-Niterói deve ter 2 milhões de veículos nas festas; pico é no sábado, 26/12 ABIH-RJ",
       "pontos_chave": [
-        "Fato Central: Ensino fundamental municipal volta em 16 de fevereiro em Bento - NB Notícias",
-        "Contexto: Ensino fundamental municipal volta em 16 de fevereiro em Bento NB Notícias",
-        "Apuração publicada por Notícias de Niterói (Icaraí, Região Oceânica e Centro)."
+        "Fato Central: Ponte Rio-Niterói deve ter 2 milhões de veículos nas festas; pico é no sábado, 26/12 - ABIH-RJ",
+        "Contexto: Ponte Rio-Niterói deve ter 2 milhões de veículos nas festas; pico é no sábado, 26/12 ABIH-RJ",
+        "Apuração publicada por Gastronomia, Festas & Eventos (Rio & Niterói)."
       ],
-      "arquivo_r": "20261226-053636_R_Niteroi_Cidade.html",
-      "arquivo_n": "20261226-053636_N_Niteroi_Cidade.html",
-      "url_original": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZTByM3E5NGpQNHN5ZkFrSkVrQ1lNWk1YenJyRHpfdmtxcER1dkMySlJlTUlqbncyZ19ZOGxybFA3cGhsdmNLaHdfT3VkLTE2SmhaQ1hEN0QxcWNndW5STTFYMFNIZC14OXVjakZicjhDTWF0Vm1rMG5xLWtBbWpNb3VwcTZSc2JCWVo0Ylg5SWRyeUJRZW1DMV9iUE1idDdRcHlOOU9VMlpELXc?oc=5",
-      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzBlYTVlOSIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfj5nvuI88L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIE5JVEVSw5NJPC90ZXh0Pgo8L3N2Zz4="
+      "arquivo_r": "20261226-052829_R_Variedades_GastronomiaFestas.html",
+      "arquivo_n": "20261226-052829_N_Variedades_GastronomiaFestas.html",
+      "url_original": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd0FWVi1qN005WmVOd21BYW5NVlpQenFfNkg3X2RERF9NWHYyOHJWdjJaLUFyQV9LcmcxYkwyMllLaTFjdmNORkNaSGpwalMzX05yQklNZnZDNWtHVk9VUkxGaU9BOWlfM0JCQ3R1U2hnSHlWaHRHdzJlRDVPemgwclZRdTljMzNlN3J2eE1mclM2bkVSUUU4YWQxYTlVNUhYejRZV2owYw?oc=5",
+      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2Q5NDZlZiIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfjq08L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIFZBUklFREFERVM8L3RleHQ+Cjwvc3ZnPg=="
     },
     {
       "carimbo_ts": "20261226-052000",
@@ -8820,28 +8909,6 @@
       "arquivo_n": "20261225-060000_N_Economia_Mercados.html",
       "url_original": "https://www.infomoney.com.br/mercados/minerio-de-ferro-de-alto-teor-o-que-e-e-por-que-e-estrategico/",
       "thumbnail_base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAsHCAoIBwsKCQoMDAsNEBsSEA8PECEYGRQbJyMpKScjJiUsMT81LC47LyUmNko3O0FDRkdGKjRNUkxEUj9FRkP/2wBDAQwMDBAOECASEiBDLSYtQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0P/wAARCACxASwDASIAAhEBAxEB/8QAGwAAAgMBAQEAAAAAAAAAAAAABAUCAwYAAQf/xAA8EAACAQMDAgUDAgMFCAMBAAABAgMABBEFEiExQQYTIlFhFDJxI0IzgbEVcpGhwQckNENS0eHwFiXC8f/EABkBAAMBAQEAAAAAAAAAAAAAAAECAwQABf/EACQRAAICAgICAgMBAQAAAAAAAAABAhEDIRIxBEETIjJRcWEj/9oADAMBAAIRAxEAPwDBItela8U1IniplQeRaHYc0RK1UHk0UBnLxRELkEEdRQ4U0VZKrTqHOBmg2FLY+sROAAybnlXhh1AphLqvl/ToICRGwB4+6hIpNrMy5YouFOa8sBdyhsp6Ac5NRxxudl8s+MKNTc3EMiI8EXDj1qaHCaeYgQyrt5KN0rO3GpSW0jNknAwazl1qNxdTPskKg/NaXCN2zMsk0qTPoseuwS7ooWRpie4rM3n6988rsQyPwqnmsotzOknpchh3FWteTvNvd23H/p61y1/BXv8Ap9N0vSbG4hje4t0aRF9KsOo7g/OaNXw5pyJLKAoQjlCQB88fmvlaa5fRrtSaTcD1JryfXdQuBia5dhjHJ6UdHeje+IprXTdMV4TE82wqGz9v9cnFYG0hM6vI3rbdgc0LJPJINpd9gOQCc4o/S32I24ttyMAChJ2jorYRayWHlPFfbvNQ4VD0qGpy20wU2UPlLwCooO4jPn73QhCeGPetHZw21zZoU2DAweaSONN3ZSWV1VCW3UqvNNrRWVARmiLrTIYolkVwc9qZ2dugtwQAeKq0STEd1PNEM80Ab6SRsPmm9+VaXaw70NNaxbMjFccQsNpkyaerdRRREcVmtxiPpoa6v5TwM1xw1vtR5OGqGm3DTzgZ4pCBNMw4NaDQ7WSMgstSnGyuOTujf6JFlFJ9qb3DrDCSfas9YXn06DccYoTW/EC+WVVuaktF3bZ2oainmNlsCktzfCZsL0rPahqEs0pwTiidPLOBmuUa2K53obRSAUUqiRaot7cnFHRxbR0q8WRkhfcWozUY7UHgCjbivLUerBpyYN/Z5PahbjTcHpWpiiUr0qua0BOcVwaMi1jjtVJRkOFZgPg1pbu2AB4pNPH+oaABJuxXhkrn6VTnmkKE/uNWLFXkK5oyOLNK2NFWCNGfavIlxKpPTPNMPJFQaAZGeB3NLyH4hUl40CAw8jvRVlqkqRktwpFAarcRR26rbrkgckUqWW7uF2ojEfimx0vsLlT/ABC9U1bzC0cYHJ5pQ3C5zg0zj01fJ3Nky+xqb6UjQLNuCyc+knhq55U2BYZUKQ/HC9e9dux0NTitzLIcDauTgE0eNLduRC3GMsDVCXYsJ468+1TSCWRdyISvvV81uYpCuNx/dkdKcx6dmyhuU9SYy244AFSnPiWx43LsznrRsMhAPuKY6YS1wBGhbIx0zirpL6OS7GIl8pTg/NO11KK1tI4Le3LSht0hCgAD80ksjqqKRxK7sM0W10zUbX6aeTZPFzucYGKy2o6fdafcymEnyAxwQetP72O5ggM8MSzicenbyVpOBfAZuEcIeit0pMcmtoplgnpkYbuVhGs6uM9CehrSWl95cYX4pdHa3Op2ZaaHy1hGVIHWo6dIspVXOMcGtOPJzRly4vjeui253XEpZRyTU4NOlmOCeKL2Ip9AzimOnSAHkUzv0IqvYD/YB2ZxSq80YpJ9prcNcxhcZFUTxxSRljiir9nSS9GY0zSk3jcK0cdjFFHkACljXCwyYBHFFfWbosZqOSVF8ULQJqc+wFVNZu5Znc8mm16zO5oTyO5pVFtWM5pOhaLXcelNNNtcuBUPLCmmujx5lBNFRa7Fck+htZ2OVHFESWe0ZxTK0jGwV1yoxiigMzF3Hgmh4AVfNMb0DeaWyyCM1VMi1sdWkileTVksigcVnV1LYetWrqQfqa4Nhd027NK5YsueKPEyuM1RIVLGmFMdI1UbualIaoOc0iQWw63YZFMIeaV23WmcDdKnJFoMKVc1TfKFi5OM0TFg4ry/iElsamuyz6F+mW8srHaAyscZPatR9AdNgVgEdCPV8VnbYi3s3SJip65ozRvEAnBgvPWoqeRSl10UxOMdPtjqw0yGdXmIH6hx+KifA8SMqTSytDITtx9ymmOhXMF/KFiTCJ/lWh2yyowG07ftzUVKSei7jFrZi18EG1licymcYO5QMMD70Nqlo1tcEyNJEvDZA6/GK+jW6Msakpgr1JoTVbS2ZDc3EoBUelegz2P5rRHPJLZll48W9HzS+to2uQ6sHzyVwARj3puyW90oW3nghTHEDsO/GD7dKTa87m8mkWQRIABuB55H9aUgPclVkVVkzgTN6QB257084/Ik0xITeNtNXY8bw4wZdhVjJwvHWn+gaMJYSsyRIkB2uz9WNKdImma5Y3M5k/TC7oyD+CKslF1G4NrcXAjzljJghj8GoSbemaoxS2kauSwkikiXT3RFX0gbMg/zq1/D9pqtqY53xdxtl9tD+HdTkvmuFgQuIkVSyjC/JOf9Ksdzaa4slrcSCGRVUqwwjn4aprWxm29CnUwmiym3uZ1MLD0YHWspO8ct4fpeFrZeN/DR1KB5Y8idF3hVORivn+is0ExEgwVOCDWvx+MU/wBmPyeUmv0aq0jKwZcdutWi5jt0JPWgJtYi8rYvWlNxf5JXPWtRjYxfUJZ59sZwM0eZLgQ8ntSnShvlBHJNaSe3KwDd7VxxlrmSVZuc9aNtpjs5Ne30QKk4x+aXZdR6SaWUFIaORxD2lUsea93Ail6RzSN3oyC1mPY0yVAbs9Me4imFg4jYVCC1Y9RRMdmwYHFBq0dF0x9Z3J2ip3M+Voa0jIUVfKnpyajRaxPdZGWNZ3UrvaTzT3VZgisM1i9VucscGqIlIqm1AhjzXsGond1pS7Fjk16ho2A1lvqGUHNTN4M9azlvMV70R9Qa6w0UyA1URRciVS6VwCEcm00bBcDuaAZahuK9KDVhUmh6t4o70RDced6cZHtWbExo/SrzZcAMetTlClotDJbpht5fLDEYBFhT3Apn4RutLWzljeEGfuSMmrY0tpo2BjBJ/dUNH+m0q6kMsa/qH0k1CTXBtGlRbyK3oeaXaMcm1zGCa1GmEGIRy8leGzSW3MksQeHEZHIz3FeXup7cgMBJj9prLF+zVON6HOp3q28TqJQuB07mspd69JMoWWInn0rjOaBnuJZrlTNN6M8iiIkSV1e2dcK2WLH7RRe+zopJaARIya0Hli/RmGQrJkkYxgA9xR9xolncoBNF5aYO1ogA2Bz/AE4ppLLp0dssmpkPGTiOdD6kJrrt7WARJEovA+AgMoGxe/t+a0wyw47WzLPDPnroWW2lRaZbCOAmFjggzLjKtn8+1Lb1bn6oozFYAOQpIGcdQK0MmqLMyGzeRIssHEhXMQHdeuB16ivEthqTRSRnH6npfdnd1GTxxxTKpbYNw0JdEvBp1tchZngvBu2gucyrjPT5+aCup7u8tAqRXDRwkCRvPJ2Z6dBgdat1vQpI7xbq3t5ZTG+X2k5IzzVtjfpb39xbTJIbWfajKTgjHTJ96rihGT6IZskorTBbfUte0myF0J5JrOUbcn1Ee4Pt/wCaB1q/tLy3W4tl8qf96+9fTfDumumkE3CDbvcIWHGOmT/IUi8S+FtOm0yW6jVVkAA8wKQT0Azjg9M/OaZ4FdoSPkPjxZ8zFwQOvNTjck5Jo3UPDt1ZQrMxjZW6Dd6uhPT8CgoYt4xnFP0Tq+h9ol4scq7jW0W5jmt+COlfPdOg2SZL09t7hk9O/NFMDTQVqjoUIB6VXpdkLhwMZoW9yy0f4YuMSAMe9CTdaGxJOVM0ln4fixu21fcafDAnQUziuY0t85HSsf4m8RCMlUNLFtlJxS6JXl1FC5C4FUpqKnuKx13rEkrk81QNUcd6ayVH0W11BCcZFFT3ieXwRXze31d1P3EUwOskp93+dI0MmE69d8tg1kbmQyMTR99dNOSM8UC60UBghBqS8GrxHXvk+wo2Cjo+lEKhIqMMJz0o+OD0DikbKxiUu1UuaskqljTE2RaqmFSJqJphSsiuUlWBHUVPGalHFvYAUQDizu5ZouHClRVzTLPAMHMgNL5LKSO3Lqx6dqBtryS3nTdyoPIrNLHy6NccnGlI2emeJ3tIjb3CEsB6WoS41NriQsTtA+KGivYJ5FbyxuHQe9M4nspG3SRAAdQKzNJPo1Jt+yqytDebmMhA/bmpW7iKQxYban3kDrTSBIrpv93YiBB1WgtQitnSVIXPmMpHJxg0qex6paA9V1YCcLpkCRRmMj9QbhnFJdO1i5sw8anLTZEgYZNGWQtoCj3LiT1bVB+3d81RdWxbVnhiAILAbx0PzWiEY/i0Z5yl+SYXoswuWeK4Z8SDAyPTgc4zyf8A+VtvCF5HJJLDcS8xJggAEuc/is/pOnRRT7ePNjy5Z19K/Ax1/Jo7RdSt7GS5guYmCysGWXHK4+apCpSpE8lxhb7NTeHzF3EbSp9QB7dqy2t6RG7x3Jjxdb+uTgj2P/ep3Xjq0t2aMxtJKOAezUg1bxpPdI6i3RGbggnOK0rRiez6Ppd/BJoHlRgiVDxGxBdRmlnifxFb6PBBFdO5upoiXRQG2qQAOM8cV84/+Wagk4nhKwTbNhdR1FV2Fvda5fmad3kLHLyMf9aa76Fqux1e+J1vljjhsvsl8xXlO4kj470t1hY5CLuJ0E0zsZIUQgKeuR8VooPDssbSwrCXDrjepwSPYnsKJ/sxLEAOIvtGQmGUjPTn+VCUbGi62YAzyofaibbUXBw1H65p0UU4SGQOXUtjbt2n2/8ANZ9lZGweoqPTos1atGhjvPO45p9olrgh81ktNzuBNaOPUhbQ8HBqidk2qG2salJBGVVu1Y66drlyznNTvtTa4fGc1Wv2Zqc3RXGr7AZYgtCScGmFwaXzdaEQzRXvq2JmY9aoAJNHWkXQ4p2TRbHASOa54DR8Eee1E/S5HIpORTiJhDz0q+KDPamP0We1WxWZB6UHIMYA0Vr04oyO1IQcUbbWucZFHpaenpU7LKJh5D1oWRqsnkHNCs/NaEjI2elq83VA5NehSaNC2SVuaOsFDSDNBLGTTDT8I4J6VzRyexulwkFu3mpnjg1m7pVe4ZuiN0rfW6Wc9oAygsRjmkWo6BLGsrqoMfYCoRfFmmS5RM/Y3q2jPn1exphY68EcmaMMtKntfLDbgfiq48wNuKhh3Bp5Y4yEjknA+jaZdQPYGa3KoD1UnFC61p0brDLGzK5OWC96x8WqPGrLESqn9vajYNSu3gVD0kyoJPT8Vm+GUXZqXkRkqYZrEED2sa2yqF3etlHqJFD6NPcJOsCkG3YHhlDEd+nv+aqtnDFC7ZlQ7l56Y/rTKxntpLqLzfLRWlG5Qv3ADofbtVaqNPZPlyla0aD6qIqQ8qqSQGVOhP8ALtVGs3cbIEsZQ8rja6gZwKHvxBLazGG3KZOEZelZYG40+5D7yrdc5q2KHFWQz5OcqGE1pLC6jyAzjnJqo6SZiWJAkJqcOtSzTDzSoI6H3o5rnzVBij2uOSaqqM7FK6WXwkjYOemM1tvD2jW9rYqbhQXJ2iNSfX+aVW8cX0vplYmRSGP/AEVrPCNq81g000pdFkBAA5b/AMUbUdsFOWkWQLfSwyAwhLVThce3fn/Wkd29tbSySSaxBFJt+5gc49lXvWs1EyrFGXLiNP8AlQ87fkjvS+206XVrG4u5bC1uZ42KRMYtuY++R71nlnTdI1x8dqNyowV9rltL5kVuzTF29U04OTj92O347UHJp318H1NsNw6MB2NfQl0myt1e3n06wVNuH/aWz+T2qmw0Ww0p2+lm/wByvPtRv+W444PcGpTyqXXZWGFx76PmuWtDhuDVc98XGAa0PjDSDExkjU7c9RWPCnNUxytWRyx4yoNtfXJzTbaBHxSOCQowpnHOXXFCY2OqBrkndVSW5lNESoS2aKskXIzQcqQVDlIEXTj2FH2lk3HFObWBGAyBTO3so+wFQlnZrj4yFNtYn2on6Ur1FOltgo6VzwA9K6M2wTxqIritQe1EpZfFMoLQADNFpAMdKqRFcFptPSihCAKLaHHQVEiio2K50fHGUueK9Fsx7U5tdP3AHFEtp5UdKo8qWiUcDasz3k7eteYGaYXsBjBNLGfBqidkpR4ui9SAK4TEHC0MZPmiLGHzZRmiKM7K4mCj1EU+ttWLwiCcEluM0vjstsIIHNA3szwHGCCKWUbGjKhvLpK3ylYwFOetDXnhNooi6SCR+61ZpGqZgKu43H3NF27yyTGXzcqO2aXi7Kc010Z46BKFDGNlPcYoRrO5SHeQ6orcNjvW8j1+C8uFtZUVCvG/FN3g061jaSW7TyQMleOtSnOUfRbHjhNXdGMsdKSYAgqpYL6R6tob2PfpmmGqafBpdgB6JJETCsOo7n/Ooavr+n2cP/16b5SSxk+aRDVDqZEc27k5JzRhFt2+gZJxSpdlE2uXEqrC3piU9qokkS6l9Tkp7+1X3dgQSIx6fel/08kTEJye+K0WZKLExbSFlVZkB6GmGmX/AJ94itGVd8KoXoaXRTYI2AI46j3qyS5RGMqK6yKQVxxg0rbXQ0Un2fUrPQIYcT3BjaVsEQftH/erLnWm0oF3jVUX0qqisdp/ia/YJFM4XaN24nmvdRm89S1xdJJuOQqt0rBOU5S+x6eOMIx+poptdlnDGyfMrDJx2NEWtzq3moLm8MAPKJGPvNZDScR3XnnItx1yeKZJrH1E7bYZpEj+1Y2wPzmklFroeM0+xnqhW822101xI0Z3O52jJ9jjpxWOur8rcvDC5WCNiFXfnb+CfkVrLK4tWtp4pXzc3G4keZgKcYGe5r5/eswmnUR7FaT1jGSv4NX8ZJu2Z/Kk0qRqhr8Wu2gspztnUY3Y5k+eKQX+itbsGRlZG5GDUdMtNQvZN2nq6CJSDIpIwD15q27a+szGL1X3gjaT7dh+Mf1rU0npdmRNrcloHj0xmxxTK20l8D01odJsoruJJUwQevwa0EemxhBhQKzOUno1qEVswNxp2xeRQaxPE/ANbTU7MK2FGaGh01XYFloJMLrtC7TtzYyCKf264SrotOjRcqtVSOIWwaPw2d89aLdxPAoi2gLtzQ1tJvOaa22F5ruFdA+S+zvK2/ivPMVTgmrpWG04rOareNCxOTRSYraH5kQjrQcj+s81mItcYvt3UQdSJOd1XSM8nsosYV2jIoqeFQlCW77UBq2W5ymDXnSuz04VxEGr4wQBWYlJDmtPqhUg80gEXmTYrdg6PP8AIqyqCJ5WwBTmxt2jwxFFaVYKACy00uII0i4wK0GUCTUBFkHt0oHULuOcg96jeQkEkUuaNzJ6cmuODIoO655plbmW3TJJxQNt5qKAVPWmEcvmqUYc11BTBnkR3yvpkNU329Idsjlt3PWjNS0SaOATqwB9hS9IZZ8IUdmPHSp6RRW9C91cIcdKhAxRvQ21q1+m+CLy+hMkreWv7cVotL/2W2kkSSyzuzA+oHoamssXpFHhktsT6JpF3rWlo8UYz0JJ61Vc+CNWAJigG0nGN3NbbxBLF4V05FsVAAGNopDa+L7yWBtw+QTUnmlFsvHBCSTMtqPgnVLNCzW5fC53RHOPzWeLvGxVl3Hocivo8HiiR7horqTZHIMZ71ktX042l5JbymMgjerfuIPTmqYcrm6kSz4VBco9CITyRKVUgoeuRzTiytVjKvcHcknpG3sT3pXLZyowAB9XYjmp2Ms63KWzybI3bnPIFPkha0TxTp7NZa2EJZ4JA7KgzndwvcH/AAr2e5uZYPpIbeN2flGA24wKY6LZ6dHu8ySUNGMSIwykg989qBvr6FjJbNFbRQhiAwJyo9xjvWR7Nq0QXR5ILf6mZgXi9XlfUDL46ZH/AJoiLS01UDUxaR8DbLE59JYDuSR1/wBKWrZmB4pf7VTyAQIy69+v/uabRafZhjsv/P8AJy5t5JMBiOeFz7Zor92FrVUaHQktNLu4fr7a2t7mVPSkb5RVzznmmd8NLuJNkVtDceYScFQ6nGfjg8H/AArIPeq2pC6k8yG08nEK/sJHH3ckc4wKKk1tLCFvqQwkOQ0sLAgH5HckdfzR/glXtluovb+Hb6E2ysbKU+pAvCjHUH/SnNxdIsIeJgysMqR3FZ/+1LB9GvnllgEcoPkxAFiCBnc35/FKvDOqm6hNu7ZKN6QOOD7VWP2X+km+Mq9GhFwJn6cn3q+OIsMgDNdFppVQ5UiiICq43jmhY3o8YlEweKT3SNLPgU8nj87Aqdtp4B6A1bkkjPxbkLLe1kjQHHFeNfFH2c8U/aNQu3igLjTk3bgPnNdFp9nStdFSTkx5akuqxG5JC00vYmEWI+1L9PilaXMikgGhKvQY37AdO8NtLLlgQKaPoEaNjFaKzCxx5244qqd1aQkCo7RbT9HzqG4JAFWTP6KVWspOMUTMzlaRx2VjL6gV6SSeajp1qZJAQKjMSzYNN9EUB1BFbMapGDLK2NYLQxwZxjilOpSsjYrTyyIkOMdqy+pzIzmqEhXNclutG6JHFNISwzS6VFfpRWmq8TDbXBNVdW9pFbKVUZIrMM5N0wTpRV7cPjDOcY6V7o8EUz88k1zAg/Tp2nkSO5YGP5rVxaXaNEjQBcjnNLT4XZ7YyxNgkZAFV6auow7oC2AOM15/kv7dnp+IvqaBrg2sICncR+3NF2upv9MdsgUrzg0hhsJ0mBmlyD0GelKfEy3oX/c2Jx1xUYOmWnFNE/EWvw3DPFKwdwe9ZqyvZPqNpQeWeKXSWs5m825JD56GnLstrYITECT3FW4Jf6Q5tv8AQRF9KbkedCXwOMUJq+hapdN9TBFJMmfSUOdo9iKOsY5bi3kMEeXxwT2p74fvYrC1Z5Ji8xP6iKeh+BSxnwlaKSxqcaZjtH0q+1QkeXKhA9TsMAY4OCetHXHhuKzmWO0l8+d09bL1Un27Vo9Uu5L62kiik/QYcoyepfxisprE9zod6vl+ULd8GNiNxXpn+dP8ksj0TWKGJW9mhis7i4lBkilS2MShGbIXd06UFqujfTtEj30O9CS3l8/nr8GpW2u3NyrRT3H1KEEIF9J3YzyR/wC80PLcLqFskTs8UyFgkccecj8e9BILYBG0sNwkUMS3lvLkBDGAc+/vT+MNpLRSiL6RCBmZysgx1G5ce+elAaWs63ZispWllUYWSZNoTnsueD0prPA8zsl7PJFFCFBVeTJxjLfzrpIMWeW3iWOxnube5uo7mXhkkWP9JgP27ex78Vn722tp5riaQ7DISQEQsMnsR2pvfWsDuS0EgsgAq4wCjg9xnnPFItXaznRDbQiJVGZ0jbPOevPQ1ye9AktbJXLhLUq8UIi8sqCD6wcf5fik2i3ZsrxJhneD2ou5W3MKxxl2c4LE9cHpQctsIvUMhf21oxKkZsztqj6lpvie0vrMF54wRwUPUUfHItysiIF9PcHNfJtF026vLvZbrJudTyODTSzF3pdyrpdM0i/cobjPz71T416JfI/ZuLm7+nYojZZetQs9fGWQ8kcGstN4o+qCiaGDz0zG5LbQR2J+etGeG4hqV95NiDJLtLkk44FHikdzbH51FmuFCnOeop0F3xLv64rH6ysmn7J0lH1BOPLAozStXuL1djFcJw7Z4FLKPsaMvTG08kSkq1TtZbdF5wKUarHcGVBbfqZ6kV5cWrmW3iZxHI55GelLSYU2hjfaqkTALyvSlF1rJWYhQ2MU21B7Czi8iWRWcAVl9S1jTkudsaAqAOgoJX6Gk69md0tN+KbtAClJ9LmCkA04M2V4rPO1I1Y6cBPewlZeBTbRYTwaGuAG5plpThEGa2Y3aMGVVIOulJiP4rJ6jG+9jWnvrxFjwOtJpGSTOasRM/llfnNNLOQIuTVos1c5xVV1CYkIFLQbB766EjYBq3S55IH3DOKUyFg9OtFdXwHArjjfaHrhntQj8EDFESSnOYgMmltnbQQxhgRkjOaIsbyIXG12FeVn3Nns4F/zQYLCe453EE9K8urWXTrMtLiQ9TxTOG+ijICEZNX38kFzaFWIORziuUY0LKUkzCrpFprQMm/Y46Ae9cNC3kwluE+2maaeLQu0RA3EkCg7JpluXkmO1R0peTRTjFgjJd2EbvJCdqn0Ko61ZYWayH694jDL3XPX+VHSXst47RtIoVftPXmkt7/aNrh4lMlwxwAeVxXJ2d12NLOOe+llW2lSHaNy4/efaq54YXtma6shI5JUufUN34PQ1nvqNRguYP0vI2tudh71qILWe7nXzGleJU8zI4DOff4pqoW0+xVc6Pa6TYSXTXHkq4G1Sm7aSOuP8qRXPiXIiiiWJVibg7MHr1+K0HirT0KiFr6GRinpi7KR+KxkloiHdsdlzhjnI/xrXjx8o2zFly8ZVEItb17m/kYzsZWPG043H3rQTSRz2MSwz/qhD5jO+SD3Gf5Vl7q3SCZZbSWMhCORnGfg96dW1nPe2MbziOWEktK4yuOfjqaGWHGg4Z8k17LoZLq8g8ma6uFhCcuDnBHTGev461K3sLSSJGjngLgtucjaZPgj3zS+4tW0sby5hi3HYC2S/tQ01+rurpBEjnps6KKTi3+JTml+QQ8CPdyMZFiUADaho+20+K5tdvmo4DYwGGf8KSW+mG6kPlSlmHJbGMVdbyzWVwNoBkB+7HQ1p40jI52wx9J1C0USs8kcAyY5A3AFCyQtPBO0DeY8A3EJkFh7/OKLlvBqUriWbyFYfYhOzP4oGWZ7a6V7ctbywrgsGzu/xp79CcdWKHmMjAEDIGDx1ppp15PbxmKKZ7dZBncCRk/mpy6sjtE0ljbF+d7KpVjz+etR1C7S8cPHFsjxjZ1waFnJDJ9fbyVhdkf0hd20nPucnv8A9q9t9UsbGyaG3kmeRyQWxgYzWdE+07WXJ9qmQUTcDXWGkbnQ/EbW8TySFFRMbVbqx9hVWteII72R9o8uTIO9TWMaU5RuR7kmvU9chAbIJoNIKb6GV7cSOpmErZ6cnmlJldiSSSaJRC7FSTipG2QUvJIbg2ArO8T8U3tNQ3qAaWzw56VCFWQ10oJnQyOI/WXzCAKaW0RCCkenZLgmtHGwEY/FUgqROcuTAr1OOaXnjvRepT4FKvqRnk09kw6OYp1NU3dypHJqkTBh1oS6BOcGusJdbxpPKB809ttMRIt6cGsxZu0UoOa0Nvqe2PBrkcRuNTntEMZJOOlKP7fljm3HIxTKZPqWJxnNLL7THCk7ajLFFu6LRzTiqscWfiJ5yMuc1o9J1pXO126e9fMYVlhm2jIp1ai4iAcNlay5MKXRsxZ3JbPoF3qcJZTnrxQ1wsMlswEmGbtms8l9HNHhjyBQgu5BcAB/SD71Hgy6yIMlttS0+B7iMFoqL8PXNzqOHmdkGcAkdK688SrFZrbnac9jQouL+SFDB5SpI2AsRyarHFKcbolLNGEqsa6jbpdym2hulS4XkyN+6qB4je0gERuCSG2vsHUUi1HStRtmZ76NoFLAGVyQQD8UDaXqaZfI8f6wjOQ0i5B+cVSPjtLZGXkq9Du81aETRXMVu08SlgiyHaVyOue5zVMtjNfRRPslj847otzcEdye1VQ6vaRxOZ7V2neQMrhgAg6nC+5qu28T31o0sieU6yZARgCAD14rTFKKpGWTcnbKpNNETCSRS/qKKijGcdyajdaxfwhYfM/RVvQoOFGPip3OvX91A6NIEUYJjQAKaXtceZtdxGc54VcbSRSSSk9lItxX1JyJc3z75ZwXJJUnoPevLe1nQqygHLbc9s10MVxLmKFWAIzuXOf/AH4p5aaRLJAn11wfXgIARgD3IplSEdtlNrkybCysqDDKGK8/OO1XDRVmmaaVyFYbiiGiJdRit7UW8Mpj2nLB4vS5HcHryMVJfEtr5ap5IR2XadsXA+Rz1oWFIVT6UtoxmBnhtwcEsuT/AIUvuBJJKzqHmjzhGkPJrRPrtqbhmeSe5ttm0xueT+DWcnmiMrG3Z1jzkBu1daOpnsVtDMxe4do4x2XrmucLA58r7G6E16oRo2VcsTzUDBPJEFUZA7UUwNA5O9iW698URiJo8KcH2NRktHhAYeo9xQzP6jXWdROT1uOeBV9su2T0iq7dA55otCkYwOtTlL0UjH2TOFPzQ8kp3VJiTVLL6qWMf2NKX6LJagvWurq0GYaad1FOx9n8q6uooAo1PoaTnrXV1E4mnauk6Gurq44hH1oyHqK6urjhxY9qsvv4ddXUAmcu/wCMPzTCH/hh+K6uqGb0acHTBV/iV6/311dUX2VXQDf/AMZa0Hgn/j4/74/rXV1a8X4mPL2x/wD7VPu/wr5/cdE/FdXV0+zodET9xqPcV1dSDl7/AGH8UMe35rq6ggsZw9Iv7w/rRlp/Duf7p/qK6uoxOkA338Uf3/8A8ihZfvFdXUGdHoIb/gl/nQn7K6upIjyLdN/i0Zafx2rq6qMREn+yT+dJ3+6urqWPYZ9Iuh6VMda6urn2cui5elQbrXV1cjmf/9k="
-    },
-    {
-      "carimbo_ts": "20261225-054036",
-      "titulo": "Petiscos leves e frescos para enfrentar o calor do verão no Rio - Rio Carta",
-      "fonte": "Gastronomia, Festas & Eventos (Rio & Niterói)",
-      "categoria_id": "Variedades",
-      "categoria_rotulo": "Variedades",
-      "icone": "🎭",
-      "cor": "#d946ef",
-      "subtopico": "GastronomiaFestas",
-      "tipo_artefato": "RN",
-      "data_fato_formatada": "25/12/2026 às 05h40",
-      "resenha_texto": "Petiscos leves e frescos para enfrentar o calor do verão no Rio Rio Carta",
-      "pontos_chave": [
-        "Fato Central: Petiscos leves e frescos para enfrentar o calor do verão no Rio - Rio Carta",
-        "Contexto: Petiscos leves e frescos para enfrentar o calor do verão no Rio Rio Carta",
-        "Apuração publicada por Gastronomia, Festas & Eventos (Rio & Niterói)."
-      ],
-      "arquivo_r": "20261225-054036_R_Variedades_GastronomiaFestas.html",
-      "arquivo_n": "20261225-054036_N_Variedades_GastronomiaFestas.html",
-      "url_original": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ0RXbzl3THhJQmtXUFVKeGM0VEx2ejVvTkFOQWQ3NktxcDdWUmRsTlBORERjTzBkbm5sMVp6b2o4cE5kc00tQVd5ZHU2Nm8zc3dobHB6akVGNjU5RTZpNXNBb200eTNtcG0zNS16dzcwakh3LXo4eTFzSEdXS0NNNW9Wd2hSVG90bEJ5WmktbVpERGhJSnpKcDZXV0Y0N2JDRnJKcDdn?oc=5",
-      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2Q5NDZlZiIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfjq08L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIFZBUklFREFERVM8L3RleHQ+Cjwvc3ZnPg=="
     },
     {
       "carimbo_ts": "20261225-052845",
