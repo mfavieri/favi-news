@@ -1,25 +1,25 @@
 {
-  "atualizado_em": "26/12/2026 22:17:23",
-  "atualizado_iso": "2026-12-26T22:17:23.661229",
-  "proximo_giro_em": "26/12/2026 22:32:23",
-  "proximo_giro_iso": "2026-12-26T22:32:23.661229",
+  "atualizado_em": "26/12/2026 22:32:03",
+  "atualizado_iso": "2026-12-26T22:32:03.725038",
+  "proximo_giro_em": "26/12/2026 22:47:03",
+  "proximo_giro_iso": "2026-12-26T22:47:03.725038",
   "janela_dias": 7,
-  "total_itens": 525,
+  "total_itens": 528,
   "status_ciclo": {
     "estado": "concluido",
-    "verificado_em": "26/12/2026 22:17:23",
-    "hora_curta": "22:17",
-    "proximo_giro": "22:32",
-    "novas_paginas": 3,
+    "verificado_em": "26/12/2026 22:32:03",
+    "hora_curta": "22:32",
+    "proximo_giro": "22:47",
+    "novas_paginas": 4,
     "fontes_verificadas": 25,
-    "expurgados_ciclo": 5,
-    "total_ativas_3dias": 525,
-    "mensagem": "Giro 22:17 OK • +3 nova(s) página(s) coletada(s) • Próximo às 22:32"
+    "expurgados_ciclo": 0,
+    "total_ativas_3dias": 528,
+    "mensagem": "Giro 22:32 OK • +4 nova(s) página(s) coletada(s) • Próximo às 22:47"
   },
   "itens": [
     {
-      "carimbo_ts": "20261226-221705",
-      "titulo": "Niterói - RJ Agora: 32°C (Céu Encoberto • Sem Chuva (0 mm)) • Vento 3 km/h | Máx 40°C / Mín 26°C",
+      "carimbo_ts": "20261226-223148",
+      "titulo": "Niterói - RJ Agora: 32°C (Céu Encoberto • Sem Chuva (0 mm)) • Vento 4 km/h | Máx 40°C / Mín 26°C",
       "fonte": "Climatempo & Defesa Civil • Niterói - RJ",
       "categoria_id": "Clima",
       "categoria_rotulo": "Clima Niterói",
@@ -27,20 +27,64 @@
       "cor": "#0284c7",
       "subtopico": "Niteroi",
       "tipo_artefato": "R",
-      "data_fato_formatada": "26/12/2026 às 22h17",
-      "resenha_texto": "Estação Niterói registra agora 32°C (Céu Encoberto • Sem Chuva (0 mm)), sensação de 37°C, vento de 3 km/h e umidade de 57%. ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 3 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-26 23:59.",
+      "data_fato_formatada": "26/12/2026 às 22h31",
+      "resenha_texto": "Estação Niterói registra agora 32°C (Céu Encoberto • Sem Chuva (0 mm)), sensação de 36°C, vento de 4 km/h e umidade de 57%. ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 4 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-26 23:59.",
       "pontos_chave": [
-        "Agora na Estação Niterói: ☁️ 32°C (Céu Encoberto • Sem Chuva (0 mm)) — Vento 3 km/h, sensação 37°C e umidade 57%.",
+        "Agora na Estação Niterói: ☁️ 32°C (Céu Encoberto • Sem Chuva (0 mm)) — Vento 4 km/h, sensação 36°C e umidade 57%.",
         "Temperaturas Hoje em Niterói: Mínima de 26°C e Máxima de 40°C | Probabilidade residual de chuva: 0%.",
-        "ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 3 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-26 23:59.",
+        "ℹ️ Tempestade passou em Niterói (estação registra 0 mm de chuva e vento de 4 km/h). Aviso preventivo do INMET (Tempestade) segue em observação regional até 2026-12-26 23:59.",
         "📅 Previsão Amanhã (2026-12-27) em Niterói: ⛅ Sol entre Nuvens — Mínima 28°C / Máxima 41°C (Chance de chuva: 28%)."
       ],
       "alerta_defesa_civil": "",
-      "arquivo_r": "20261226-221705_R_Clima_Niteroi.html",
-      "arquivo_n": "20261226-221705_N_Clima_Niteroi.html",
+      "arquivo_r": "20261226-223148_R_Clima_Niteroi.html",
+      "arquivo_n": "20261226-223148_N_Clima_Niteroi.html",
       "arquivo_a": "",
       "url_original": "https://www.climatempo.com.br/previsao-do-tempo/cidade/315/niteroi-rj",
-      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgODAwIDQyMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMjg0YzciLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMwMzY5YTEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgZmlsbD0idXJsKCNza3kpIiByeD0iMTYiLz4KICA8Y2lyY2xlIGN4PSI2ODAiIGN5PSI5MCIgcj0iMTEwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMTIiLz4KICA8dGV4dCB4PSI3NTIiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjYmFlNmZkIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjE5IiBsZXR0ZXItc3BhY2luZz0iMS4yIj7wn5ONIEVTVEHDh8ODTyBPRklDSUFMIOKAoiBOSVRFUsOTSSAtIFJKPC90ZXh0PgogIDx0ZXh0IHg9IjQ4IiB5PSIxNjQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iMTAwIj4zMsKwQzwvdGV4dD4KICA8dGV4dCB4PSIzMzAiIHk9IjEyNCIgZm9udC1zaXplPSI2MiI+4piB77iPPC90ZXh0PgogIDx0ZXh0IHg9IjQxNSIgeT0iMTIwIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI1Ij5Dw6l1IEVuY29iZXJ0byDigKIgU2VtIENodXZhIDwvdGV4dD4KICA8dGV4dCB4PSI0MTUiIHk9IjE1OCIgZmlsbD0iI2ZkZTA0NyIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIyMiI+U2Vuc2HDp8OjbyB0w6lybWljYTogMzfCsEM8L3RleHQ+CiAgPHJlY3QgeD0iNDgiIHk9IjIzNiIgd2lkdGg9IjcwNCIgaGVpZ2h0PSIxMDQiIHJ4PSIxNiIgZmlsbD0iIzBmMTcyYSIgZmlsbC1vcGFjaXR5PSIwLjY4IiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS1vcGFjaXR5PSIwLjM1Ii8+CiAgPHRleHQgeD0iODYiIHk9IjI3NCIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxNyI+TcONTiAvIE3DgVggSE9KRTwvdGV4dD4KICA8dGV4dCB4PSI4NiIgeT0iMzE0IiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI2Ij7irIcgMjbCsEMgIC8gIOKshiA0MMKwQzwvdGV4dD4KICA8dGV4dCB4PSIzNjAiIHk9IjI3NCIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxNyI+Q0hBTkNFIERFIENIVVZBPC90ZXh0PgogIDx0ZXh0IHg9IjM2MCIgeT0iMzE0IiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI2Ij7imJQgMCU8L3RleHQ+CiAgPHRleHQgeD0iNTk1IiB5PSIyNzQiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMTciPlVNSURBREUgQVI8L3RleHQ+CiAgPHRleHQgeD0iNTk1IiB5PSIzMTQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPvCfkqcgNTclPC90ZXh0Pgo8L3N2Zz4="
+      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgODAwIDQyMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMjg0YzciLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMwMzY5YTEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgZmlsbD0idXJsKCNza3kpIiByeD0iMTYiLz4KICA8Y2lyY2xlIGN4PSI2ODAiIGN5PSI5MCIgcj0iMTEwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMTIiLz4KICA8dGV4dCB4PSI3NTIiIHk9IjQ4IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjYmFlNmZkIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjE5IiBsZXR0ZXItc3BhY2luZz0iMS4yIj7wn5ONIEVTVEHDh8ODTyBPRklDSUFMIOKAoiBOSVRFUsOTSSAtIFJKPC90ZXh0PgogIDx0ZXh0IHg9IjQ4IiB5PSIxNjQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iMTAwIj4zMsKwQzwvdGV4dD4KICA8dGV4dCB4PSIzMzAiIHk9IjEyNCIgZm9udC1zaXplPSI2MiI+4piB77iPPC90ZXh0PgogIDx0ZXh0IHg9IjQxNSIgeT0iMTIwIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI1Ij5Dw6l1IEVuY29iZXJ0byDigKIgU2VtIENodXZhIDwvdGV4dD4KICA8dGV4dCB4PSI0MTUiIHk9IjE1OCIgZmlsbD0iI2ZkZTA0NyIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIyMiI+U2Vuc2HDp8OjbyB0w6lybWljYTogMzbCsEM8L3RleHQ+CiAgPHJlY3QgeD0iNDgiIHk9IjIzNiIgd2lkdGg9IjcwNCIgaGVpZ2h0PSIxMDQiIHJ4PSIxNiIgZmlsbD0iIzBmMTcyYSIgZmlsbC1vcGFjaXR5PSIwLjY4IiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS1vcGFjaXR5PSIwLjM1Ii8+CiAgPHRleHQgeD0iODYiIHk9IjI3NCIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxNyI+TcONTiAvIE3DgVggSE9KRTwvdGV4dD4KICA8dGV4dCB4PSI4NiIgeT0iMzE0IiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI2Ij7irIcgMjbCsEMgIC8gIOKshiA0MMKwQzwvdGV4dD4KICA8dGV4dCB4PSIzNjAiIHk9IjI3NCIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxNyI+Q0hBTkNFIERFIENIVVZBPC90ZXh0PgogIDx0ZXh0IHg9IjM2MCIgeT0iMzE0IiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjI2Ij7imJQgMCU8L3RleHQ+CiAgPHRleHQgeD0iNTk1IiB5PSIyNzQiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMTciPlVNSURBREUgQVI8L3RleHQ+CiAgPHRleHQgeD0iNTk1IiB5PSIzMTQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjYiPvCfkqcgNTclPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "carimbo_ts": "20261226-222505",
+      "titulo": "Ocupação Escola Popular para Reforma Urbana Miguel Baldez - PCB - Partido Comunista Brasileiro",
+      "fonte": "Notícias de Niterói (Icaraí, Região Oceânica e Centro)",
+      "categoria_id": "Niteroi",
+      "categoria_rotulo": "Niterói",
+      "icone": "🏙️",
+      "cor": "#0ea5e9",
+      "subtopico": "Cidade",
+      "tipo_artefato": "RN",
+      "data_fato_formatada": "26/12/2026 às 22h25",
+      "resenha_texto": "Ocupação Escola Popular para Reforma Urbana Miguel Baldez PCB - Partido Comunista Brasileiro",
+      "pontos_chave": [
+        "Fato Central: Ocupação Escola Popular para Reforma Urbana Miguel Baldez - PCB - Partido Comunista Brasileiro",
+        "Contexto: Ocupação Escola Popular para Reforma Urbana Miguel Baldez PCB - Partido Comunista Brasileiro",
+        "Apuração publicada por Notícias de Niterói (Icaraí, Região Oceânica e Centro)."
+      ],
+      "arquivo_r": "20261226-222505_R_Niteroi_Cidade.html",
+      "arquivo_n": "20261226-222505_N_Niteroi_Cidade.html",
+      "url_original": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1yMmpCYVBLeElJNlpfdU04eGxJaFhqbkJscHViREdMc3dPZ1RxcS1TLUJoTDVka294ZFljQ2RBZ1k5S2NieFhF?oc=5",
+      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzBlYTVlOSIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfj5nvuI88L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIE5JVEVSw5NJPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "carimbo_ts": "20261226-222100",
+      "titulo": "Carros cruzam a Baía de Guanabara enquanto navios passam por baixo: a ponte de 13 km que fez a BR-101 subir no meio da água - Crusoé",
+      "fonte": "Notícias de Niterói (Icaraí, Região Oceânica e Centro)",
+      "categoria_id": "Niteroi",
+      "categoria_rotulo": "Niterói",
+      "icone": "🏙️",
+      "cor": "#0ea5e9",
+      "subtopico": "Cidade",
+      "tipo_artefato": "RN",
+      "data_fato_formatada": "26/12/2026 às 22h21",
+      "resenha_texto": "Carros cruzam a Baía de Guanabara enquanto navios passam por baixo: a ponte de 13 km que fez a BR-101 subir no meio da água Crusoé",
+      "pontos_chave": [
+        "Fato Central: Carros cruzam a Baía de Guanabara enquanto navios passam por baixo: a ponte de 13 km que fez a BR-101 subir no meio da água - Crusoé",
+        "Contexto: Carros cruzam a Baía de Guanabara enquanto navios passam por baixo: a ponte de 13 km que fez a BR-101 subir no meio da água Crusoé",
+        "Apuração publicada por Notícias de Niterói (Icaraí, Região Oceânica e Centro)."
+      ],
+      "arquivo_r": "20261226-222100_R_Niteroi_Cidade.html",
+      "arquivo_n": "20261226-222100_N_Niteroi_Cidade.html",
+      "url_original": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90ZE1nQWtRNDBTaG8yOVBFT3FWRmxhbmNLVHNJWTdkMkkxb1F5UUpUY3Q5UWJ6UUw4SFVnaUl5UlBpV3pJZC0wQTQzOXVUSTJFclZIRUtuY2F5M1Boal9jSWZGeWkyR3NKR2VEcmFn?oc=5",
+      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzBlYTVlOSIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfj5nvuI88L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIE5JVEVSw5NJPC90ZXh0Pgo8L3N2Zz4="
     },
     {
       "carimbo_ts": "20261226-220623",
@@ -240,6 +284,28 @@
       "arquivo_n": "20261226-204003_A_Clima_AlertaRJ.html",
       "url_original": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT1E4N0IzZTNqeEJnTXU2TXJlZVlQNV9lOXF0STBhSFZ1aEQ0UDNRQlNEcU5INk9QRUNKR1dEVTJfcXJHNkh3X0FYMUlUQ3F5STZRenZpY01CbXB1VDRHZ1JaMk1hYlBIbFZ3VmxOUmFFSkwzY0E5a015NmpHNlBGVjgzS2Eybkw0QkpPdGg3LUdVcTNYbEp5ZkpDLS1yUVRBa3p5NlBDUXRMTHBxT2dKOWlIenoxNGNmREE4QTNOT2ZIWVl6RmtPSFR30gHYAUFVX3lxTE1hZW9FRkR3NHZhdGtmRjliMmJXaWdSRnFHSWlwREdVZEV3THpUN1E0ZkNBZWRKZHM1TVdYdnlOeDJrWlRvUFVXaXljQS15eTJjNDg3QlFELU4tNE5lQlBuMkJWMzdXSUpvTFBCVG1qUHZnSFdaWTVhMllBSUdLbHc3aThkOFVWMUFfeHBaUUphV3JIOXRWMHQ1MTNFY24wNG90RzFXYzRDSEl2RDhWZ1NzUXBNY2pMN2RXWThySENVSE1Vd0RGS3pabWJSb2RQQl91NE1hN1p2Qg?oc=5",
       "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzAyODRjNyIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPuKbhTwvdGV4dD4KICA8dGV4dCB4PSI1MCUiIHk9IjcyJSIgZG9taW5hbnQtYmFzZWxpbmU9Im1pZGRsZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZmZmZiIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIyMiIgbGV0dGVyLXNwYWNpbmc9IjEiPkZBVkkgTkVXUyDigKIgQ0xJTUEgTklURVLDk0k8L3RleHQ+Cjwvc3ZnPg=="
+    },
+    {
+      "carimbo_ts": "20261226-203804",
+      "titulo": "Niterói tem novo recorde e bate 39,7°C, a 16ª maior em todo país - A Seguir Niterói",
+      "fonte": "Notícias de Niterói (Icaraí, Região Oceânica e Centro)",
+      "categoria_id": "Niteroi",
+      "categoria_rotulo": "Niterói",
+      "icone": "🏙️",
+      "cor": "#0ea5e9",
+      "subtopico": "Cidade",
+      "tipo_artefato": "RN",
+      "data_fato_formatada": "26/12/2026 às 20h38",
+      "resenha_texto": "Niterói tem novo recorde e bate 39,7°C, a 16ª maior em todo país A Seguir Niterói",
+      "pontos_chave": [
+        "Fato Central: Niterói tem novo recorde e bate 39,7°C, a 16ª maior em todo país - A Seguir Niterói",
+        "Contexto: Niterói tem novo recorde e bate 39,7°C, a 16ª maior em todo país A Seguir Niterói",
+        "Apuração publicada por Notícias de Niterói (Icaraí, Região Oceânica e Centro)."
+      ],
+      "arquivo_r": "20261226-203804_R_Niteroi_Cidade.html",
+      "arquivo_n": "20261226-203804_N_Niteroi_Cidade.html",
+      "url_original": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcFRVTVB0RGg0VXY0dE01SHd1eXlrVm5GME55UldTZUJiRTltc1NXc0VLbWRVTXlLejZEUjZCUmNZXzh6TEJKb2NERzJmRlBfak9fcnVLYWstSHUzeGFUSVJDWjZQZ0JSY2l5eEM3ZDA0WXRpX1BvelFpWkZiVFBEdk9JdExScXhmWlBLTGdDcEJsa3NKTW5BU0VvcllaeUIwOE9R?oc=5",
+      "thumbnail_base64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjI1IiB2aWV3Qm94PSIwIDAgNDAwIDIyNSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzBlYTVlOSIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIgc3RvcC1vcGFjaXR5PSIwLjk4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgcng9IjEyIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI0NCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNTQiPvCfj5nvuI88L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI3MiUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSIxIj5GQVZJIE5FV1Mg4oCiIE5JVEVSw5NJPC90ZXh0Pgo8L3N2Zz4="
     },
     {
       "carimbo_ts": "20261226-203803",
